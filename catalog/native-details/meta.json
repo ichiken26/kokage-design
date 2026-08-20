@@ -1,0 +1,12 @@
+{
+  "name": "Native Details",
+  "description": "JavaScriptを使わない標準アコーディオン",
+  "genres": ["simple", "soft"],
+  "design_type": { "component": "details" },
+  "category": "disclosure",
+  "tags": ["details", "accordion"],
+  "favorite": true,
+  "source_url": null,
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

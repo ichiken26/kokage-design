@@ -1,0 +1,14 @@
+dialog {
+  position: static;
+  max-width: 28rem;
+  padding: 1.5rem;
+  border: 0;
+  border-radius: 1rem;
+  box-shadow: 0 1.5rem 4rem rgb(20 20 18 / 18%);
+  background: #fffef8;
+  color: #292922;
+}
+
+dialog::backdrop {
+  background: rgb(20 20 18 / 35%);
+}

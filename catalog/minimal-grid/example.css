@@ -1,0 +1,14 @@
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(12rem, 1fr);
+  gap: 2rem;
+  max-width: 64rem;
+  margin-inline: auto;
+  padding: 1.5rem;
+}
+
+@media (width < 42rem) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kokage.local/schemas/mcp-design-summary.schema.json",
+  "title": "McpDesignSummary",
+  "description": "検索結果。コード全文は載せない。次に get_design を呼ぶための索引。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "description",
+    "genres",
+    "design_type",
+    "category",
+    "tags",
+    "favorite"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "description": { "type": "string" },
+    "genres": {
+      "$ref": "./design.schema.json#/$defs/Genres"
+    },
+    "design_type": {
+      "$ref": "./design.schema.json#/$defs/DesignType"
+    },
+    "category": { "type": "string" },
+    "tags": {
+      "$ref": "./design.schema.json#/$defs/Tags"
+    },
+    "favorite": { "type": "boolean" }
+  }
+}

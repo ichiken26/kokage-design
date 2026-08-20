@@ -1,0 +1,1 @@
+@include ./.claude/AGENTS.md

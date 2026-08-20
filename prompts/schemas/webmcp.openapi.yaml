@@ -1,0 +1,153 @@
+openapi: 3.1.0
+info:
+  title: CSS Design Book MCP / WebMCP
+  version: 0.1.0
+  description: |
+    同一 Worker の `/mcp`（Streamable HTTP）が Tool の実体。
+    WebMCP は Cloudflare の Site MCP Server Pack が `tools/list` を読み、
+    ブラウザの modelContext へ登録する。アプリは registerTool しない。
+
+    Tool は2つだけ。
+    - search_designs: 索引。コードなし
+    - get_design: 構造化JSON。HTML_example と CSS_example を含む
+x-mcp:
+  transport: streamable-http
+  endpoint: /mcp
+  session: stateless
+x-webmcp:
+  dashboard: Agent Readiness > WebMCP
+  pack: mcp-server-client
+  mcp_url: /mcp
+  bridge_script: /.webmcp/bridge.js
+  app_must_not_register_tools: true
+paths:
+  /mcp:
+    post:
+      operationId: mcpJsonRpc
+      summary: MCP Streamable HTTP
+      description: |
+        JSON-RPC。ブラウザから直接開かない。
+        WebMCP bridge と外部 MCP client が同じ endpoint を叩く。
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/JsonRpcRequest"
+      responses:
+        "200":
+          description: JSON-RPC result または SSE
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/JsonRpcResponse"
+            text/event-stream:
+              schema:
+                type: string
+  /mcp/tools/search_designs:
+    post:
+      operationId: search_designs
+      summary: デザインを探す
+      description: |
+        x-mcp-tool。コード全文は返さない。
+        候補の id を得たら get_design を呼ぶ。
+      x-mcp-tool: search_designs
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "./search-query.schema.json"
+      responses:
+        "200":
+          description: 要約配列
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: false
+                required: [items, total]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: "./mcp-design-summary.schema.json"
+                  total:
+                    type: integer
+                    minimum: 0
+  /mcp/tools/get_design:
+    post:
+      operationId: get_design
+      summary: 1件の構造化デザインを返す
+      description: |
+        x-mcp-tool。AIが読み取りやすい完成形。
+        design_type で部品かレイアウトかを明示する。
+        無い id は tools/call の result.isError。HTTP 404 ではない。
+      x-mcp-tool: get_design
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [id]
+              properties:
+                id:
+                  type: string
+      responses:
+        "200":
+          description: McpDesign
+          content:
+            application/json:
+              schema:
+                $ref: "./mcp-design.schema.json"
+              examples:
+                button:
+                  value:
+                    id: ghost-button
+                    name: Ghost Button
+                    description: 低彩度の境界線ボタン
+                    genres: [chic, simple]
+                    design_type:
+                      component: button
+                    category: button
+                    tags: [ghost, border]
+                    favorite: false
+                    HTML_example: "<button type=\"button\">Save</button>"
+                    CSS_example: "button{border:1px solid currentColor;background:transparent}"
+                    source_url: null
+components:
+  schemas:
+    JsonRpcRequest:
+      type: object
+      required: [jsonrpc, method]
+      properties:
+        jsonrpc:
+          const: "2.0"
+        id:
+          description: 通知のときは省略可
+        method:
+          type: string
+          enum:
+            - initialize
+            - tools/list
+            - tools/call
+            - ping
+        params:
+          type: object
+    JsonRpcResponse:
+      type: object
+      required: [jsonrpc]
+      properties:
+        jsonrpc:
+          const: "2.0"
+        id: {}
+        result: {}
+        error:
+          type: object
+          properties:
+            code:
+              type: integer
+            message:
+              type: string

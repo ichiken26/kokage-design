@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kokage.local/schemas/error.schema.json",
+  "title": "ErrorBody",
+  "description": "公開 HTTP のエラー。収録検証の失敗は HTTP に出さず、テストまたは起動を落とす。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["error", "code"],
+  "properties": {
+    "error": {
+      "type": "string",
+      "description": "人が読める一文。stackは載せない。"
+    },
+    "code": {
+      "type": "string",
+      "enum": ["bad_request", "not_found", "internal"]
+    }
+  }
+}

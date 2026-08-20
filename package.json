@@ -1,0 +1,56 @@
+{
+  "name": "kokage-design",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#/*": "./src/*"
+  },
+  "scripts": {
+    "dev": "vite dev --port 3000",
+    "generate-routes": "tsr generate",
+    "generate-contracts": "cd prompts/schemas && json2ts -i design.schema.json -o ../../src/contracts/generated/design.d.ts --bannerComment '/* Generated from prompts/schemas. Do not edit. */' && json2ts -i catalog-entry.schema.json -o ../../src/contracts/generated/catalog-entry.d.ts --bannerComment '/* Generated from prompts/schemas. Do not edit. */' && json2ts -i search-query.schema.json -o ../../src/contracts/generated/search-query.d.ts --bannerComment '/* Generated from prompts/schemas. Do not edit. */' && json2ts -i mcp-design.schema.json -o ../../src/contracts/generated/mcp-design.d.ts --bannerComment '/* Generated from prompts/schemas. Do not edit. */' && json2ts -i mcp-design-summary.schema.json -o ../../src/contracts/generated/mcp-design-summary.d.ts --bannerComment '/* Generated from prompts/schemas. Do not edit. */' && json2ts -i error.schema.json -o ../../src/contracts/generated/error.d.ts --bannerComment '/* Generated from prompts/schemas. Do not edit. */'",
+    "build": "vite build",
+    "preview": "npm run build && vite preview",
+    "lint": "eslint",
+    "format": "prettier --write . && eslint --fix",
+    "check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "deploy": "npm run build && wrangler deploy",
+    "cf-typegen": "wrangler types"
+  },
+  "dependencies": {
+    "@cfworker/json-schema": "^4.1.1",
+    "@modelcontextprotocol/server": "^2.0.0",
+    "@tanstack/react-router": "latest",
+    "@tanstack/react-start": "latest",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.26.0",
+    "@cloudflare/vitest-pool-workers": "^0.21.0",
+    "@tanstack/eslint-config": "latest",
+    "@tanstack/router-cli": "^1.132.0",
+    "@types/node": "^22.20.1",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^9.20.0",
+    "json-schema-to-typescript": "^15.0.4",
+    "prettier": "^3.8.1",
+    "typescript": "^6.0.2",
+    "vite": "^8.0.0",
+    "vitest": "^4.1.0",
+    "wrangler": "^4.124.0",
+    "yaml": "^2.9.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "lightningcss",
+      "sharp",
+      "workerd"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Open Dialog",
+  "description": "open属性で表示するネイティブダイアログ",
+  "genres": ["editorial", "simple"],
+  "design_type": { "component": "dialog" },
+  "category": "overlay",
+  "tags": ["dialog", "modal"],
+  "favorite": false,
+  "source_url": null,
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

@@ -1,0 +1,124 @@
+openapi: 3.1.0
+info:
+  title: CSS Design Book HTTP API
+  version: 0.1.0
+  description: |
+    辞書の読み取り面。収録はリポジトリの HTML/CSS セット。
+    公開操作は GET のみ。作成・更新・削除は無い。
+    正本の型は JSON Schema を $ref する。
+servers:
+  - url: /
+paths:
+  /openapi.json:
+    get:
+      operationId: getOpenApi
+      summary: この仕様そのもの
+      responses:
+        "200":
+          description: OpenAPI 3.1 document
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/designs:
+    get:
+      operationId: listDesigns
+      summary: 検索付き一覧
+      parameters:
+        - name: q
+          in: query
+          schema:
+            $ref: "./search-query.schema.json#/properties/q"
+        - name: genre
+          in: query
+          schema:
+            $ref: "./design.schema.json#/$defs/Genre"
+        - name: category
+          in: query
+          schema:
+            $ref: "./search-query.schema.json#/properties/category"
+        - name: tag
+          in: query
+          schema:
+            $ref: "./design.schema.json#/$defs/Tag"
+        - name: favorite
+          in: query
+          schema:
+            type: boolean
+        - name: design_type_kind
+          in: query
+          schema:
+            $ref: "./search-query.schema.json#/properties/design_type_kind"
+        - name: design_type_name
+          in: query
+          schema:
+            $ref: "./search-query.schema.json#/properties/design_type_name"
+        - name: limit
+          in: query
+          schema:
+            $ref: "./search-query.schema.json#/properties/limit"
+        - name: offset
+          in: query
+          schema:
+            $ref: "./search-query.schema.json#/properties/offset"
+      responses:
+        "200":
+          description: 一覧。html/css は含めない
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DesignList"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+  /api/designs/{id}:
+    parameters:
+      - $ref: "#/components/parameters/DesignId"
+    get:
+      operationId: getDesign
+      summary: 1件。html/css 原文を含む
+      responses:
+        "200":
+          description: 詳細
+          content:
+            application/json:
+              schema:
+                $ref: "./design.schema.json"
+        "404":
+          $ref: "#/components/responses/NotFound"
+components:
+  parameters:
+    DesignId:
+      name: id
+      in: path
+      required: true
+      schema:
+        type: string
+        pattern: "^[a-z0-9][a-z0-9-]*$"
+  schemas:
+    DesignList:
+      type: object
+      additionalProperties: false
+      required: [items, total]
+      properties:
+        items:
+          type: array
+          items:
+            $ref: "./mcp-design-summary.schema.json"
+        total:
+          type: integer
+          minimum: 0
+    ErrorBody:
+      $ref: "./error.schema.json"
+  responses:
+    BadRequest:
+      description: 検索条件の違反
+      content:
+        application/json:
+          schema:
+            $ref: "./error.schema.json"
+    NotFound:
+      description: 無い
+      content:
+        application/json:
+          schema:
+            $ref: "./error.schema.json"

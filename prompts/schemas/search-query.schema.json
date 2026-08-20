@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kokage.local/schemas/search-query.schema.json",
+  "title": "SearchQuery",
+  "description": "HTTP一覧と search_designs で共有する検索条件。",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "q": {
+      "type": "string",
+      "maxLength": 120,
+      "description": "name と description の部分一致。"
+    },
+    "genre": {
+      "$ref": "./design.schema.json#/$defs/Genre"
+    },
+    "category": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "tag": {
+      "$ref": "./design.schema.json#/$defs/Tag"
+    },
+    "favorite": {
+      "type": "boolean"
+    },
+    "design_type_kind": {
+      "$ref": "./design.schema.json#/$defs/DesignTypeKind"
+    },
+    "design_type_name": {
+      "type": "string",
+      "maxLength": 40,
+      "description": "例: button。kind と併用する。"
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 20
+    },
+    "offset": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 0
+    }
+  }
+}

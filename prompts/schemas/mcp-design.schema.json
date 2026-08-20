@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kokage.local/schemas/mcp-design.schema.json",
+  "title": "McpDesign",
+  "description": "MCP / WebMCP が返す1件。AIがそのまま再利用できる形。Domain の html/css を HTML_example/CSS_example へ写す。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "description",
+    "genres",
+    "design_type",
+    "category",
+    "tags",
+    "favorite",
+    "HTML_example",
+    "CSS_example"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "description": { "type": "string" },
+    "genres": {
+      "$ref": "./design.schema.json#/$defs/Genres"
+    },
+    "design_type": {
+      "$ref": "./design.schema.json#/$defs/DesignType"
+    },
+    "category": {
+      "type": "string"
+    },
+    "tags": {
+      "$ref": "./design.schema.json#/$defs/Tags"
+    },
+    "favorite": {
+      "type": "boolean"
+    },
+    "HTML_example": {
+      "type": "string",
+      "description": "収録HTMLの原文。sanitizeしない。"
+    },
+    "CSS_example": {
+      "type": "string",
+      "description": "収録CSSの原文。sanitizeしない。"
+    },
+    "source_url": {
+      "type": ["string", "null"]
+    }
+  }
+}

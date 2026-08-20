@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kokage.local/schemas/catalog-entry.schema.json",
+  "title": "CatalogEntry",
+  "description": "catalog/<id>/meta.json。id はディレクトリ名であり、このファイルには書かない。html/css は隣のファイル。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "description",
+    "genres",
+    "design_type",
+    "category",
+    "tags",
+    "favorite",
+    "created_at",
+    "updated_at"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 500
+    },
+    "genres": {
+      "$ref": "./design.schema.json#/$defs/Genres"
+    },
+    "design_type": {
+      "$ref": "./design.schema.json#/$defs/DesignType"
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "tags": {
+      "$ref": "./design.schema.json#/$defs/Tags"
+    },
+    "favorite": {
+      "type": "boolean"
+    },
+    "source_url": {
+      "type": ["string", "null"],
+      "maxLength": 500
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "収録時に meta.json へ手で書く。実行時に now() しない。"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "収録時に meta.json へ手で書く。実行時に now() しない。"
+    }
+  }
+}

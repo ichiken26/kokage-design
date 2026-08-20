@@ -1,0 +1,9 @@
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+prompts/
+.claude/AGENTS.md
+.claude/CLAUDE.md
+.claude/skills/
+src/contracts/generated/
+worker-configuration.d.ts
