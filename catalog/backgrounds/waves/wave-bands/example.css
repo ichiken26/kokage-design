@@ -1,0 +1,15 @@
+section {
+  display: grid;
+  place-items: end start;
+  min-width: min(100%, 18rem);
+  min-height: 10rem;
+  padding: 1rem;
+  border-radius: 1.1rem;
+  background:
+    radial-gradient(120% 80% at 0% 100%, var(--accent-2) 0 42%, transparent 43%),
+    radial-gradient(120% 80% at 100% 100%, var(--accent) 0 38%, transparent 39%),
+    var(--paper);
+  color: var(--ink);
+}
+
+h1 { margin: 0; font-size: 1.1rem; }

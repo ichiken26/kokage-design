@@ -1,0 +1,12 @@
+section {
+  display: grid;
+  place-items: center;
+  min-width: min(100%, 18rem);
+  min-height: 10rem;
+  border-radius: 1.1rem;
+  background-color: var(--on-accent);
+  background-image: radial-gradient(var(--muted) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+h1 { margin: 0; font-size: 1.2rem; }

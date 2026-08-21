@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "メモ欄",
+    "en": "Note Area"
+  },
+  "description": {
+    "ja": "複数行の入力面",
+    "en": "A multi-line input surface"
+  },
+  "genres": [
+    "simple",
+    "editorial"
+  ],
+  "category": "form",
+  "tags": [
+    "textarea",
+    "label"
+  ],
+  "source_url": "https://uiverse.io/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z",
+  "favorite": false
+}

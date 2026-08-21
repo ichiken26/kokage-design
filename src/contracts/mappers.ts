@@ -20,6 +20,7 @@ export function toMcpDesign(design: Design): McpDesign {
     ...toDesignSummary(design),
     HTML_example: design.html,
     CSS_example: design.css,
+    colors: design.colors,
     source_url: design.source_url ?? null,
   }
 }

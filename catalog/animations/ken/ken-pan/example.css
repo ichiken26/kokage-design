@@ -1,0 +1,22 @@
+figure {
+  margin: 0;
+  width: min(100%, 16rem);
+  overflow: hidden;
+  border-radius: 1rem;
+}
+
+p {
+  display: grid;
+  place-items: center;
+  margin: 0;
+  aspect-ratio: 16 / 10;
+  background: var(--accent-2);
+  color: var(--on-accent);
+  font-weight: 800;
+  animation: ken 8s ease-in-out infinite alternate;
+}
+
+@keyframes ken {
+  from { transform: scale(1); }
+  to { transform: scale(1.12); }
+}

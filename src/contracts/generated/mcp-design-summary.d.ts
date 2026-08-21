@@ -40,8 +40,8 @@ export type Tags =
  */
 export interface McpDesignSummary {
   id: string;
-  name: string;
-  description: string;
+  name: LocalizedName;
+  description: LocalizedDescription;
   genres: Genres;
   /**
    * キーが種類、値がその種類での名前。キーは1つだけ。
@@ -74,4 +74,12 @@ export interface McpDesignSummary {
   category: string;
   tags: Tags;
   favorite: boolean;
+}
+export interface LocalizedName {
+  ja: string;
+  en: string;
+}
+export interface LocalizedDescription {
+  ja: string;
+  en: string;
 }

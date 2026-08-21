@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "シェブロンアイコン",
+    "en": "Chevron Icon"
+  },
+  "description": {
+    "ja": "線だけのシェブロン",
+    "en": "A line-only chevron"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "icon",
+  "tags": [
+    "chevron",
+    "stroke"
+  ],
+  "favorite": true,
+  "source_url": "https://css.gg/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

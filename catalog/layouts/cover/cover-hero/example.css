@@ -1,0 +1,23 @@
+section {
+  display: grid;
+  place-content: center;
+  min-height: 14rem;
+  padding: 1.5rem;
+  border-radius: 1.2rem;
+  background: var(--ink);
+  color: var(--on-accent);
+  text-align: center;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+h1 {
+  font: 600 2.4rem/1 Palatino, Georgia, serif;
+}
+
+p {
+  color: var(--line);
+}

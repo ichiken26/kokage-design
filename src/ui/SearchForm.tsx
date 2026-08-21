@@ -1,5 +1,11 @@
 import type { SearchQuery } from '../contracts/generated/search-query'
 import { copy } from './copy'
+import {
+  componentFamilyLabel,
+  componentFamilyOrder,
+  designTypeKinds,
+  designTypeLabel,
+} from './design-types'
 import type { Language } from './language'
 
 interface SearchFormProps {
@@ -9,10 +15,43 @@ interface SearchFormProps {
 
 export function SearchForm({ language, query }: SearchFormProps) {
   return (
-    <form action={`/${language}/designs`} method="get" className="search-form">
+    <form
+      action={`/${language}`}
+      method="get"
+      className="search-form"
+      aria-label={copy('search', language)}
+    >
       <label>
         {copy('query', language)}
         <input name="q" defaultValue={query.q} maxLength={120} />
+      </label>
+      <label>
+        {copy('type', language)}
+        <select
+          name="design_type_kind"
+          defaultValue={query.design_type_kind ?? ''}
+        >
+          <option value="">—</option>
+          {designTypeKinds.map((kind) => (
+            <option key={kind} value={kind}>
+              {designTypeLabel(kind, language)}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label>
+        {copy('family', language)}
+        <select
+          name="design_type_name"
+          defaultValue={query.design_type_name ?? ''}
+        >
+          <option value="">—</option>
+          {componentFamilyOrder.map((family) => (
+            <option key={family} value={family}>
+              {componentFamilyLabel(family, language)}
+            </option>
+          ))}
+        </select>
       </label>
       <label>
         {copy('genre', language)}
@@ -35,18 +74,9 @@ export function SearchForm({ language, query }: SearchFormProps) {
         {copy('tag', language)}
         <input name="tag" defaultValue={query.tag} maxLength={32} />
       </label>
-      <label className="checkbox-label">
-        <input
-          type="checkbox"
-          name="favorite"
-          value="true"
-          defaultChecked={query.favorite === true}
-        />
-        {copy('favoritesOnly', language)}
-      </label>
       <p className="form-actions">
         <button type="submit">{copy('apply', language)}</button>
-        <a href={`/${language}/designs`}>{copy('clear', language)}</a>
+        <a href={`/${language}`}>{copy('clear', language)}</a>
       </p>
     </form>
   )

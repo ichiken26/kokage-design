@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "ネイティブセレクト",
+    "en": "Native Select"
+  },
+  "description": {
+    "ja": "標準の選択メニュー",
+    "en": "A native select menu"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "form",
+  "tags": [
+    "select",
+    "label"
+  ],
+  "source_url": "https://getcssscan.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z",
+  "favorite": false
+}

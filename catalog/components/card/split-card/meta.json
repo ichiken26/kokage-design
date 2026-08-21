@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "分割カード",
+    "en": "Split Card"
+  },
+  "description": {
+    "ja": "色面と本文を分けたカード",
+    "en": "A card that splits color and copy"
+  },
+  "genres": [
+    "editorial",
+    "simple"
+  ],
+  "category": "card",
+  "tags": [
+    "card",
+    "split"
+  ],
+  "favorite": false,
+  "source_url": "https://uiverse.io/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

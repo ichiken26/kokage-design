@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "択一ラジオ",
+    "en": "Choice Radio"
+  },
+  "description": {
+    "ja": "排他のラジオボタン",
+    "en": "Exclusive radio buttons"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "form",
+  "tags": [
+    "radio",
+    "fieldset"
+  ],
+  "source_url": "https://getcssscan.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z",
+  "favorite": false
+}

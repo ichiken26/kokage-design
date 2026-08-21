@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "中央の読み幅",
+    "en": "Center Measure"
+  },
+  "description": {
+    "ja": "読み幅を中央に固定する",
+    "en": "Pin the reading width to the center"
+  },
+  "genres": [
+    "editorial",
+    "simple"
+  ],
+  "category": "prose",
+  "tags": [
+    "center",
+    "measure"
+  ],
+  "favorite": false,
+  "source_url": "https://every-layout.dev/layouts/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

@@ -1,0 +1,14 @@
+article {
+  box-sizing: content-box;
+  max-width: 36ch;
+  margin-inline: auto;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+h1 {
+  margin-block-end: 0.6rem;
+}

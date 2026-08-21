@@ -1,0 +1,10 @@
+label {
+  display: grid;
+  gap: 0.45rem;
+  min-width: min(100%, 16rem);
+  font-weight: 700;
+}
+
+input {
+  accent-color: var(--accent);
+}

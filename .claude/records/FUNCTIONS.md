@@ -3,7 +3,6 @@
 | 関数名                 | 機能概要                           | 入力                            | 出力                  | 定義ファイルパス                        | 親関数                                               |
 | ---------------------- | ---------------------------------- | ------------------------------- | --------------------- | --------------------------------------- | ---------------------------------------------------- |
 | `searchDesigns`        | カタログ検索・絞り込み・ページング | `SearchQuery`                   | `DesignSearchResult`  | `src/application/designs.ts`            | API GET、`searchDesignsServer`、MCP `search_designs` |
-| `getDesign`            | IDによるデザイン取得               | `id: string`                    | `Design \| undefined` | `src/application/designs.ts`            | API GET、`getDesignServer`、MCP `get_design`         |
 | `composeCatalogDesign` | メタデータとHTML/CSSの検証・合成   | `id`, `metadata`, `html`, `css` | `Design`              | `src/persistence/catalog-repository.ts` | `loadDesign`                                         |
 | `readAllDesigns`       | 検証済み全デザイン取得             | なし                            | `readonly Design[]`   | `src/persistence/catalog-repository.ts` | `searchDesigns`                                      |
 | `readDesignById`       | 検証済みデザインのID検索           | `id: string`                    | `Design \| undefined` | `src/persistence/catalog-repository.ts` | `getDesign`                                          |
@@ -30,7 +29,6 @@
 | `jsonResponse`        | キャッシュヘッダー付きJSONレスポンス生成 | `body`, `status`      | `Response`                 | `src/http/responses.ts`           | 各HTTP GETハンドラー |
 | `errorResponse`       | 契約準拠エラーレスポンス生成             | `ErrorBody`, `status` | `Response`                 | `src/http/responses.ts`           | API GETハンドラー    |
 | `searchDesignsServer` | UI用サーバー検索関数                     | `SearchQuery`         | `DesignSearchResult`       | `src/server-functions/designs.ts` | デザイン一覧loader   |
-| `getDesignServer`     | UI用サーバー詳細取得関数                 | `id`                  | `Design \| undefined`      | `src/server-functions/designs.ts` | デザイン詳細loader   |
 | `handleMcpRequest`    | MCP Streamable HTTP処理                  | `Request`             | `Promise<Response>`        | `src/mcp/server.ts`               | `POST /mcp`          |
 | `getRouter`           | TanStack Router生成                      | なし                  | Router                     | `src/router.tsx`                  | TanStack Start       |
 

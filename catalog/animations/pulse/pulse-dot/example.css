@@ -1,0 +1,19 @@
+p {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+span {
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: pulse 1.2s ease-out infinite;
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.25); opacity: 0.55; }
+}

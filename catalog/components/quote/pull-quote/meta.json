@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "プルクオート",
+    "en": "Pull Quote"
+  },
+  "description": {
+    "ja": "大きな引用でページを割る",
+    "en": "A large quote that splits the page"
+  },
+  "genres": [
+    "editorial",
+    "brutalist"
+  ],
+  "category": "prose",
+  "tags": [
+    "blockquote",
+    "editorial"
+  ],
+  "favorite": false,
+  "source_url": "https://tympanus.net/codrops/css_reference/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

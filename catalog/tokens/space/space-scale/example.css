@@ -1,0 +1,16 @@
+ul {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  height: 1.1rem;
+  background: var(--ink);
+  border-radius: 999px;
+}
+
+.s1 { width: var(--space-1); }
+.s2 { width: var(--space-2); }
+.s3 { width: var(--space-3); }

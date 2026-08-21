@@ -1,6 +1,6 @@
 # CSS Design Book
 
-TanStack Start と Cloudflare Workers で動く、セマンティック HTML と生 CSS の読み取り専用カタログです。
+TanStack Start と Cloudflare Workers で動く、セマンティック HTML と生 CSS のカタログです。公開面は読み取り専用です。収録の追加・編集は `/admin`（ローカル `npm run dev` で `catalog/` に保存）です。
 
 ## 責務
 
@@ -12,19 +12,27 @@ TanStack Start と Cloudflare Workers で動く、セマンティック HTML と
 - `src/mcp`: `/mcp` の薄い Streamable HTTP adapter
 - `catalog`: Git 管理する HTML/CSS セット
 
-D1、書き込み API、管理画面はありません。
+D1 は使いません。公開 HTTP に書き込み API はありません。`/admin` の保存は開発サーバだけが `catalog/` に書きます。
 
 呼び出し方向は `UI / HTTP / MCP → Application → Repository` です。UI は REST を経由せず TanStack server functions から Application を呼びます。HTTP と MCP は同じ `searchDesigns` / `getDesign` を薄く公開します。
 
 ## Catalog
 
-1件は `catalog/<slug>/` に次の3ファイルを置きます。
+1件は `catalog/<kind>/<name>/<slug>/` に置きます。
 
 ```text
-meta.json
-example.html
-example.css
+catalog/components/button/ghost-button/
+  meta.json
+  example.html
+  example.css
+  warm/example.json
+  mono/example.json
+  dark/example.json
 ```
+
+`kind` は `components` / `layouts` / `flex` / `grids` / `animations` / `backgrounds` / `icons` / `tokens`。`name` は `design_type` の値（コンポーネントなら `button`）。`id` は葉ディレクトリ名です。`design_type` はパスから合成し、`meta.json` には書きません。
+
+`example.css` は形とレイアウトです。各色彩フォルダの `example.css` は部品自身の色（文字・塗り・枠）だけです。共通パレットと同じなら省略し、`tokens/palette/palette-tokens` の同名色を使います。`example.json` が `is_default` と `color_name` を持ちます。ページ背景は置きません。公開される `css` は構造 CSS と選んだ色彩の結合です。
 
 `meta.json` は `prompts/schemas/catalog-entry.schema.json` に従い、`id` は書きません。`id` はディレクトリ名です。`created_at` と `updated_at` は RFC 3339 date-time を手で記録します。HTML/CSS はビルド時に Worker bundle へ収録され、ファイル不足、スキーマ違反、JavaScript、イベント属性、通信を発生させる URL があればテストまたは起動が失敗します。
 

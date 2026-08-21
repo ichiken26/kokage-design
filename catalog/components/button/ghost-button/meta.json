@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "ゴーストボタン",
+    "en": "Ghost Button"
+  },
+  "description": {
+    "ja": "低彩度の境界線ボタン",
+    "en": "Low-chroma outline button"
+  },
+  "genres": [
+    "chic",
+    "simple"
+  ],
+  "category": "button",
+  "tags": [
+    "ghost",
+    "border"
+  ],
+  "favorite": true,
+  "source_url": "https://getcssscan.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

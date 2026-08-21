@@ -11,17 +11,38 @@ import {
 } from '../contracts/schemas'
 import type { Design } from '../contracts/generated/design'
 
+const bilingual = {
+  ja: 'ゴーストボタン',
+  en: 'Ghost Button',
+}
+
 const design: Design = {
   id: 'ghost-button',
-  name: 'Ghost Button',
-  description: '低彩度の境界線ボタン',
+  name: bilingual,
+  description: {
+    ja: '低彩度の境界線ボタン',
+    en: 'Low-chroma outline button',
+  },
   genres: ['chic', 'simple'],
   design_type: { component: 'button' },
   category: 'button',
   tags: ['ghost', 'border'],
   favorite: false,
   html: '<button type="button">Save</button>',
-  css: 'button { border: 1px solid currentColor; }',
+  css: {
+    warm: 'button { border: 1px solid currentColor; }',
+    mono: 'button { border: 1px solid currentColor; }',
+    dark: 'button { border: 1px solid currentColor; }',
+  },
+  colors: [
+    { id: 'warm', is_default: true, color_name: { ja: '暖色', en: 'Warm' } },
+    {
+      id: 'mono',
+      is_default: false,
+      color_name: { ja: 'モノクロ', en: 'Mono' },
+    },
+    { id: 'dark', is_default: false, color_name: { ja: 'ダーク', en: 'Dark' } },
+  ],
   source_url: null,
   created_at: '2026-08-21T00:00:00Z',
   updated_at: '2026-08-21T00:00:00Z',
@@ -31,7 +52,6 @@ const catalogEntry = {
   name: design.name,
   description: design.description,
   genres: design.genres,
-  design_type: design.design_type,
   category: design.category,
   tags: design.tags,
   favorite: design.favorite,
@@ -57,6 +77,12 @@ describe('JSON Schema contracts', () => {
     expect(inspectCatalogEntry({ ...catalogEntry, id: design.id }).valid).toBe(
       false,
     )
+    expect(
+      inspectCatalogEntry({
+        ...catalogEntry,
+        design_type: design.design_type,
+      }).valid,
+    ).toBe(false)
   })
 
   it('requires CatalogEntry timestamps and classification metadata', () => {
@@ -131,6 +157,7 @@ describe('MCP mappings', () => {
     expect(validateMcpDesign(mapped)).toBe(true)
     expect(mapped.HTML_example).toBe(design.html)
     expect(mapped.CSS_example).toBe(design.css)
+    expect(mapped.colors).toBe(design.colors)
     expect(mapped).not.toHaveProperty('html')
     expect(mapped).not.toHaveProperty('css')
     expect(mapped).not.toHaveProperty('created_at')

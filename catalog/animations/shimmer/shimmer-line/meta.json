@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "シマーライン",
+    "en": "Shimmer Line"
+  },
+  "description": {
+    "ja": "読み込み中の光る帯",
+    "en": "A loading shimmer bar"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "motion",
+  "tags": [
+    "shimmer",
+    "loading"
+  ],
+  "favorite": false,
+  "source_url": "https://animista.net/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

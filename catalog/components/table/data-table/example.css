@@ -1,0 +1,19 @@
+table {
+  border-collapse: collapse;
+  min-width: min(100%, 16rem);
+  background: var(--paper);
+}
+
+caption {
+  padding-bottom: 0.4rem;
+  font-weight: 800;
+  text-align: start;
+}
+
+th, td {
+  padding: 0.5rem 0.7rem;
+  border-bottom: 1px solid var(--line);
+  text-align: start;
+}
+
+thead th { background: var(--chip); }

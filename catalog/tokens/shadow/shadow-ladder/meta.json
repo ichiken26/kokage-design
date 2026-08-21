@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "影の段階",
+    "en": "Shadow Ladder"
+  },
+  "description": {
+    "ja": "影の強さを段階で持つ",
+    "en": "Shadow strength in steps"
+  },
+  "genres": [
+    "simple",
+    "editorial"
+  ],
+  "category": "tokens",
+  "tags": [
+    "shadow",
+    "elevation"
+  ],
+  "favorite": false,
+  "source_url": "https://open-props.style/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

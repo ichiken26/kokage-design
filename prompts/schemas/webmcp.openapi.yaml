@@ -106,8 +106,12 @@ paths:
                 button:
                   value:
                     id: ghost-button
-                    name: Ghost Button
-                    description: 低彩度の境界線ボタン
+                    name:
+                      ja: ゴーストボタン
+                      en: Ghost Button
+                    description:
+                      ja: 低彩度の境界線ボタン
+                      en: Low-chroma outline button
                     genres: [chic, simple]
                     design_type:
                       component: button
@@ -115,7 +119,14 @@ paths:
                     tags: [ghost, border]
                     favorite: false
                     HTML_example: "<button type=\"button\">Save</button>"
-                    CSS_example: "button{border:1px solid currentColor;background:transparent}"
+                    CSS_example:
+                      warm: ":root{--ink:#241c16}\nbutton{border:1px solid currentColor;background:transparent}"
+                      mono: ":root{--ink:#111}\nbutton{border:1px solid currentColor;background:transparent}"
+                      dark: ":root{--ink:#1a1d27}\nbutton{border:1px solid currentColor;background:transparent}"
+                    colors:
+                      - id: warm
+                        is_default: true
+                        color_name: { ja: 暖色, en: Warm }
                     source_url: null
 components:
   schemas:

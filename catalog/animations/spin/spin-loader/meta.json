@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "回転ローダー",
+    "en": "Spin Loader"
+  },
+  "description": {
+    "ja": "円環の回転ローダー",
+    "en": "A spinning ring loader"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "motion",
+  "tags": [
+    "spin",
+    "loader"
+  ],
+  "favorite": false,
+  "source_url": "https://uiverse.io/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

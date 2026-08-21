@@ -1,0 +1,25 @@
+section {
+  display: flex;
+  flex-direction: column;
+  min-height: 14rem;
+  border-radius: 1rem;
+  overflow: hidden;
+  background: var(--paper);
+}
+
+header,
+footer,
+p {
+  margin: 0;
+  padding: 0.8rem 1rem;
+}
+
+header,
+footer {
+  background: var(--chip);
+  font-weight: 700;
+}
+
+p {
+  flex: 1;
+}

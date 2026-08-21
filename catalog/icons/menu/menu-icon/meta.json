@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "メニューアイコン",
+    "en": "Menu Icon"
+  },
+  "description": {
+    "ja": "三本線のメニュー",
+    "en": "A three-line menu"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "icon",
+  "tags": [
+    "menu",
+    "stroke"
+  ],
+  "favorite": false,
+  "source_url": "https://css.gg/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

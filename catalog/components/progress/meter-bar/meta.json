@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "メーターバー",
+    "en": "Meter Bar"
+  },
+  "description": {
+    "ja": "進捗を示すバー",
+    "en": "A bar that shows progress"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "status",
+  "tags": [
+    "progress",
+    "meter"
+  ],
+  "source_url": "https://modern-css.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z",
+  "favorite": false
+}

@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "フェードリフト",
+    "en": "Fade Lift"
+  },
+  "description": {
+    "ja": "現れて少し浮く",
+    "en": "Appear and lift slightly"
+  },
+  "genres": [
+    "simple",
+    "editorial"
+  ],
+  "category": "motion",
+  "tags": [
+    "fade",
+    "lift"
+  ],
+  "favorite": true,
+  "source_url": "https://animista.net/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

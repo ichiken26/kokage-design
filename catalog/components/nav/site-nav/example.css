@@ -1,0 +1,15 @@
+ul {
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0.6rem 0.9rem;
+  border-radius: 999px;
+  background: var(--ink);
+  list-style: none;
+}
+
+a {
+  color: var(--on-accent);
+  font-weight: 650;
+  text-decoration: none;
+}

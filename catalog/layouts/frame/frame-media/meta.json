@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "メディア枠",
+    "en": "Frame Media"
+  },
+  "description": {
+    "ja": "比率を保つメディア枠",
+    "en": "A media frame that keeps its ratio"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "media",
+  "tags": [
+    "frame",
+    "ratio"
+  ],
+  "favorite": false,
+  "source_url": "https://every-layout.dev/layouts/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

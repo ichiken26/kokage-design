@@ -1,0 +1,4 @@
+p { margin: 0; font-family: Palatino, Georgia, serif; }
+.s0 { font-size: var(--s0); }
+.s1 { font-size: var(--s1); }
+.s2 { font-size: var(--s2); font-weight: 600; }

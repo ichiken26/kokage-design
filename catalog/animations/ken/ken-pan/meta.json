@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "ケンバーンズ",
+    "en": "Ken Pan"
+  },
+  "description": {
+    "ja": "面がゆっくり拡大する",
+    "en": "A surface that slowly enlarges"
+  },
+  "genres": [
+    "editorial",
+    "simple"
+  ],
+  "category": "motion",
+  "tags": [
+    "scale",
+    "pan"
+  ],
+  "favorite": false,
+  "source_url": "https://animista.net/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

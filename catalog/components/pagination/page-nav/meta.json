@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "ページナビ",
+    "en": "Page Nav"
+  },
+  "description": {
+    "ja": "ページ送り",
+    "en": "Pagination"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "nav",
+  "tags": [
+    "pagination",
+    "nav"
+  ],
+  "source_url": "https://codefronts.com/components/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z",
+  "favorite": false
+}

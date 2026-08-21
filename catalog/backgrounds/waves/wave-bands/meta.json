@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "ウェーブバンド",
+    "en": "Wave Bands"
+  },
+  "description": {
+    "ja": "重なる波の帯",
+    "en": "Overlapping wave bands"
+  },
+  "genres": [
+    "editorial",
+    "simple"
+  ],
+  "category": "surface",
+  "tags": [
+    "wave",
+    "bands"
+  ],
+  "favorite": false,
+  "source_url": "https://haikei.app/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

@@ -50,9 +50,10 @@ async function resolvedReference(
   const hashIndex = reference.indexOf('#')
   const filename = hashIndex === -1 ? reference : reference.slice(0, hashIndex)
   const fragment = hashIndex === -1 ? '' : reference.slice(hashIndex)
-  if (!filename) return pointerValue(document, fragment)
-  const referencedUrl = new URL(filename, documentUrl)
-  const referencedDocument = await loadDocument(referencedUrl)
+  const referencedUrl = filename ? new URL(filename, documentUrl) : documentUrl
+  const referencedDocument = filename
+    ? await loadDocument(referencedUrl)
+    : document
   return bundleValue(pointerValue(referencedDocument, fragment), {
     document: referencedDocument,
     documentUrl: referencedUrl,

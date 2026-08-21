@@ -1,0 +1,24 @@
+section {
+  display: grid;
+  grid-template:
+    "head head" auto
+    "nav main" 1fr
+    "foot foot" auto
+    / 7rem 1fr;
+  min-height: 14rem;
+  gap: 0.5rem;
+}
+
+header { grid-area: head; }
+nav { grid-area: nav; }
+article { grid-area: main; }
+footer { grid-area: foot; }
+
+header, nav, article, footer {
+  padding: 0.7rem;
+  border-radius: 0.7rem;
+  background: var(--paper);
+}
+
+header, footer { background: var(--chip); }
+nav { background: var(--ink); color: var(--on-accent); }

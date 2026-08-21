@@ -1,0 +1,15 @@
+section {
+  display: grid;
+  place-items: center;
+  min-width: min(100%, 18rem);
+  min-height: 10rem;
+  border-radius: 1.1rem;
+  background-color: var(--ink);
+  background-image:
+    linear-gradient(rgb(from var(--paper) r g b / 8%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(from var(--paper) r g b / 8%) 1px, transparent 1px);
+  background-size: 10px 10px;
+  color: var(--on-accent);
+}
+
+h1 { margin: 0; }

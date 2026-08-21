@@ -48,17 +48,30 @@ export type Tags =
   | [Tag, Tag, Tag, Tag, Tag, Tag, Tag]
   | [Tag, Tag, Tag, Tag, Tag, Tag, Tag, Tag];
 export type Tag = string;
+/**
+ * @minItems 1
+ * @maxItems 8
+ */
+export type Colors =
+  | [Color]
+  | [Color, Color]
+  | [Color, Color, Color]
+  | [Color, Color, Color, Color]
+  | [Color, Color, Color, Color, Color]
+  | [Color, Color, Color, Color, Color, Color]
+  | [Color, Color, Color, Color, Color, Color, Color]
+  | [Color, Color, Color, Color, Color, Color, Color, Color];
 
 /**
  * 図鑑に置く1件。セマンティックHTMLと生CSSのみ。MCPへ出すときは mcp-design.schema.json へ写す。
  */
 export interface Design {
   /**
-   * ディレクトリ名。meta.json には書かない。
+   * 葉ディレクトリ名。meta.json には書かない。パスは catalog/<kind>/<name>/<id>。
    */
   id: string;
-  name: string;
-  description: string;
+  name: LocalizedName;
+  description: LocalizedDescription;
   genres: Genres;
   design_type: DesignType;
   category: string;
@@ -71,14 +84,34 @@ export interface Design {
    * 完成したセマンティックHTML。script不可。
    */
   html: string;
-  /**
-   * 生CSS。外部url()と@importは不可。
-   */
-  css: string;
+  css: ColorwayCss;
+  colors: Colors;
   /**
    * 着想元。コピー元ではない。無ければ null。
    */
   source_url?: string | null;
   created_at: string;
   updated_at: string;
+}
+export interface LocalizedName {
+  ja: string;
+  en: string;
+}
+export interface LocalizedDescription {
+  ja: string;
+  en: string;
+}
+/**
+ * 色彩フォルダ名から収録CSS。ページ背景は含めない。ディスクは <color>/example.css。
+ */
+export interface ColorwayCss {
+  [k: string]: string;
+}
+export interface Color {
+  /**
+   * 色彩フォルダ名。
+   */
+  id: string;
+  is_default: boolean;
+  color_name: LocalizedName;
 }

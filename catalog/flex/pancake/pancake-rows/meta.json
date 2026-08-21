@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "パンケーキ行",
+    "en": "Pancake Rows"
+  },
+  "description": {
+    "ja": "ヘッダー・本文・フッターを縦に分ける",
+    "en": "Split header, body, and footer vertically"
+  },
+  "genres": [
+    "simple",
+    "editorial"
+  ],
+  "category": "page",
+  "tags": [
+    "pancake",
+    "rows"
+  ],
+  "favorite": false,
+  "source_url": "https://1linelayouts.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

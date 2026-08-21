@@ -5,7 +5,7 @@
  */
 export interface SearchQuery {
   /**
-   * name と description の部分一致。
+   * name と description の ja / en 部分一致。
    */
   q?: string;
   genre?: "chic" | "simple" | "brutalist" | "editorial" | "soft" | "dense";

@@ -5,7 +5,8 @@
 | ファイル | 対象 |
 |---|---|
 | `design.schema.json` | 実行時1件（HTTP詳細の形） |
-| `catalog-entry.schema.json` | `catalog/<id>/meta.json`。id は書かない |
+| `catalog-entry.schema.json` | `catalog/<kind>/<name>/<id>/meta.json`。id と design_type は書かない |
+| `color-entry.schema.json` | `catalog/<kind>/<name>/<id>/<color>/example.json` |
 | `search-query.schema.json` | 検索条件。HTTP と MCP で共有。`lang` は含めない |
 | `mcp-design.schema.json` | MCP 詳細。`HTML_example` / `CSS_example` |
 | `mcp-design-summary.schema.json` | 一覧・検索。コードなし |
@@ -16,11 +17,15 @@
 ## 収録から Design への合成
 
 ```text
-id         = ディレクトリ名（meta.json に id を置いたらスキーマ違反）
+id         = 葉ディレクトリ名（meta.json に id を置いたらスキーマ違反）
 html       = example.html
-css        = example.css
+css        = 各 <color>/example.css（無ければ tokens/palette/palette-tokens/<color>） + example.css（構造）
+colors     = 各 <color>/example.json（id はフォルダ名。is_default はちょうど1つ）
+design_type = パス catalog/<kind>/<name>/<id>/（meta.json に置いたらスキーマ違反）
 その他     = meta.json（created_at / updated_at を含む）
 ```
+
+色彩ファイルは部品の色だけ。ページ／ステージ背景は置かない。
 
 `created_at` / `updated_at` は RFC 3339 date-time（例: `2026-08-21T00:00:00Z`）を meta に手で書く。日付だけは不可。`new Date()` で埋めない。
 不正な HTML/CSS のセットは HTTP 400 にしない。テストを落とす。マージしない。
@@ -28,8 +33,9 @@ css        = example.css
 ## 写像
 
 ```text
-Design.html  →  McpDesign.HTML_example
-Design.css   →  McpDesign.CSS_example
+Design.html   →  McpDesign.HTML_example
+Design.css    →  McpDesign.CSS_example
+Design.colors →  McpDesign.colors
 ```
 
 写像関数は1つ。HTTP と MCP で別実装しない。

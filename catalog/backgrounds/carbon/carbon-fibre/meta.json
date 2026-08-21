@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "カーボン地",
+    "en": "Carbon Fibre"
+  },
+  "description": {
+    "ja": "細かい格子の地",
+    "en": "A fine lattice ground"
+  },
+  "genres": [
+    "brutalist",
+    "dense"
+  ],
+  "category": "surface",
+  "tags": [
+    "carbon",
+    "grid"
+  ],
+  "favorite": false,
+  "source_url": "https://heropatterns.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

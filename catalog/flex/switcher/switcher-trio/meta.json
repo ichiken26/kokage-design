@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "スイッチトリオ",
+    "en": "Switcher Trio"
+  },
+  "description": {
+    "ja": "幅が足りなければ縦に折る",
+    "en": "Stack vertically when width runs out"
+  },
+  "genres": [
+    "simple",
+    "editorial"
+  ],
+  "category": "columns",
+  "tags": [
+    "switcher",
+    "trio"
+  ],
+  "favorite": true,
+  "source_url": "https://every-layout.dev/layouts/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

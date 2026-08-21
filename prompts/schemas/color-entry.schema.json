@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kokage.local/schemas/color-entry.schema.json",
+  "title": "ColorEntry",
+  "description": "catalog/<kind>/<name>/<id>/<color>/example.json。id はフォルダ名。css は隣の example.css。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["is_default", "color_name"],
+  "properties": {
+    "is_default": {
+      "type": "boolean"
+    },
+    "color_name": {
+      "$ref": "./design.schema.json#/$defs/LocalizedName"
+    }
+  }
+}

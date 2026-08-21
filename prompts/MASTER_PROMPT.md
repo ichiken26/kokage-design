@@ -8,7 +8,7 @@
 ## プロダクト
 
 セマンティックHTMLと生CSSだけで完成したデザインの辞書。
-収録はリポジトリにあらかじめ置く。人間も AI も **GET して使うだけ**。追加・編集・削除の画面と API は無い。
+収録はリポジトリの `catalog/`。公開 Web と MCP は **GET して使う**。追加・編集は `/admin`（ローカル dev がファイルに書く）。公開 HTTP の保存 API は無い。
 
 保存物の制約は `prompts/NATIVE_HTML.md`。
 CSSの着想元は `prompts/CSS_REFERENCES.md`（コピー禁止）。
@@ -43,29 +43,41 @@ UIライブラリ、CSSフレームワーク、大規模状態管理は追加し
 ```json
 {
   "id": "ghost-button",
-  "name": "Ghost Button",
-  "description": "低彩度の境界線ボタン",
+  "name": { "ja": "ゴーストボタン", "en": "Ghost Button" },
+  "description": { "ja": "低彩度の境界線ボタン", "en": "Low-chroma outline button" },
   "genres": ["chic", "simple"],
   "design_type": { "component": "button" },
   "category": "button",
   "tags": ["ghost", "border"],
   "favorite": false,
   "HTML_example": "<button type=\"button\">Save</button>",
-  "CSS_example": "button { ... }",
+  "CSS_example": {
+    "warm": ":root { --ink: #241c16; }\\n\\nbutton { ... }",
+    "mono": ":root { --ink: #111; }\\n\\nbutton { ... }",
+    "dark": ":root { --ink: #1a1d27; }\\n\\nbutton { ... }"
+  },
+  "colors": [
+    { "id": "warm", "is_default": true, "color_name": { "ja": "暖色", "en": "Warm" } },
+    { "id": "mono", "is_default": false, "color_name": { "ja": "モノクロ", "en": "Mono" } },
+    { "id": "dark", "is_default": false, "color_name": { "ja": "ダーク", "en": "Dark" } }
+  ],
   "source_url": null
 }
 ```
 
 - `design_type` はキーが種類、値が名前。キーは1つ（component / layout / flex / grid / animation / background / icon / token）
 - 一覧系ツールは HTML/CSS 全文を返さない（トークン浪費を防ぐ）
-- 詳細ツールが `HTML_example` と `CSS_example` を返す
+- 詳細ツールが `HTML_example` と `CSS_example` と `colors` を返す。部品の色だけ。ページ背景は含めない
 
 ### 人間向け（Web UI）
 
 - プレビュー（sandboxed iframe + srcdoc）
 - `<details>` で HTML と CSS をインラインコードとして提示
-- コピーは収録原文
-- 器の文言は ja / en。パスは `/{lang}/designs`。検索 query に lang を混ぜない
+- HTMLコピーは収録原文。CSSコピーは選んだ色彩。ページ背景は収録に置かない
+- 器の文言と catalog の name / description は ja / en。パスは `/{lang}` と `/{lang}/{id}`。検索 query に lang を混ぜない
+- トップは検索と全 `design_type` のジャンプ先を置き、カードは収録 HTML/CSS のライブプレビュー
+- 器の見た目は `CSS_REFERENCES.md` の思想でギャラリーらしくする。収録のコピーはしない
+- 収録は全 `design_type` を揃える。参考サイトのコピーはしない
 
 ## 構成
 

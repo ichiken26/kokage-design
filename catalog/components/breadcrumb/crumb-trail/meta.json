@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "パンくず",
+    "en": "Crumb Trail"
+  },
+  "description": {
+    "ja": "階層を示すパンくず",
+    "en": "Breadcrumbs for hierarchy"
+  },
+  "genres": [
+    "simple",
+    "editorial"
+  ],
+  "category": "nav",
+  "tags": [
+    "breadcrumb",
+    "nav"
+  ],
+  "source_url": "https://codefronts.com/components/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z",
+  "favorite": false
+}

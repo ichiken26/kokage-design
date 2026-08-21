@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "余白スケール",
+    "en": "Space Scale"
+  },
+  "description": {
+    "ja": "余白の段階を見せる",
+    "en": "A scale of spacing"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "tokens",
+  "tags": [
+    "space",
+    "scale"
+  ],
+  "favorite": false,
+  "source_url": "https://open-props.style/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

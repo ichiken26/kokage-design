@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "積みリスト",
+    "en": "Stacked List"
+  },
+  "description": {
+    "ja": "項目を積むリスト",
+    "en": "A stacked list of items"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "list",
+  "tags": [
+    "list",
+    "stack"
+  ],
+  "source_url": "https://smolcss.dev/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z",
+  "favorite": false
+}

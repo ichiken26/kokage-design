@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "ニューモーフィック",
+    "en": "Neu Press"
+  },
+  "description": {
+    "ja": "柔らかい押下感のボタン",
+    "en": "A soft pressable button"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "button",
+  "tags": [
+    "neumorphism",
+    "press"
+  ],
+  "favorite": false,
+  "source_url": "https://neumorphism.io/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

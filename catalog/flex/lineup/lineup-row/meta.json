@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "横一列",
+    "en": "Lineup Row"
+  },
+  "description": {
+    "ja": "アイテムを一点で横に揃える",
+    "en": "Align items on one axis"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "toolbar",
+  "tags": [
+    "lineup",
+    "row"
+  ],
+  "favorite": false,
+  "source_url": "https://1linelayouts.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

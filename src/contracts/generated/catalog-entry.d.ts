@@ -36,40 +36,12 @@ export type Tags =
   | [string, string, string, string, string, string, string, string];
 
 /**
- * catalog/<id>/meta.json。id はディレクトリ名であり、このファイルには書かない。html/css は隣のファイル。
+ * catalog/<kind>/<name>/<id>/meta.json。id は葉ディレクトリ名。design_type はパスから合成し、このファイルには書かない。html/css は隣のファイル。
  */
 export interface CatalogEntry {
-  name: string;
-  description: string;
+  name: LocalizedName;
+  description: LocalizedDescription;
   genres: Genres;
-  /**
-   * キーが種類、値がその種類での名前。キーは1つだけ。
-   */
-  design_type:
-    | {
-        component: string;
-      }
-    | {
-        layout: string;
-      }
-    | {
-        flex: string;
-      }
-    | {
-        grid: string;
-      }
-    | {
-        animation: string;
-      }
-    | {
-        background: string;
-      }
-    | {
-        icon: string;
-      }
-    | {
-        token: string;
-      };
   category: string;
   tags: Tags;
   favorite: boolean;
@@ -82,4 +54,12 @@ export interface CatalogEntry {
    * 収録時に meta.json へ手で書く。実行時に now() しない。
    */
   updated_at: string;
+}
+export interface LocalizedName {
+  ja: string;
+  en: string;
+}
+export interface LocalizedDescription {
+  ja: string;
+  en: string;
 }

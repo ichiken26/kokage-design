@@ -1,0 +1,27 @@
+article {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  max-width: 26rem;
+}
+
+.thumb {
+  display: grid;
+  place-items: center;
+  width: 3.2rem;
+  height: 3.2rem;
+  margin: 0;
+  border-radius: 0.8rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 800;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 1.1rem;
+}

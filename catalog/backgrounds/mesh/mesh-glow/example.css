@@ -1,0 +1,14 @@
+section {
+  display: grid;
+  place-items: center;
+  min-width: min(100%, 18rem);
+  min-height: 10rem;
+  border-radius: 1.1rem;
+  background:
+    radial-gradient(circle at 20% 20%, color-mix(in srgb, var(--accent) 55%, var(--paper)), transparent 45%),
+    radial-gradient(circle at 80% 0%, color-mix(in srgb, var(--accent-2) 55%, var(--paper)), transparent 40%),
+    radial-gradient(circle at 70% 80%, color-mix(in srgb, var(--accent) 40%, transparent), transparent 42%),
+    var(--chip);
+}
+
+h1 { margin: 0; }

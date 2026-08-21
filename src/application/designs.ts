@@ -15,7 +15,13 @@ export interface DesignSearchResult {
 function includesQuery(design: Design, q: string | undefined): boolean {
   if (!q) return true
   const needle = q.toLocaleLowerCase()
-  return `${design.name}\n${design.description}`
+  return [
+    design.name.ja,
+    design.name.en,
+    design.description.ja,
+    design.description.en,
+  ]
+    .join('\n')
     .toLocaleLowerCase()
     .includes(needle)
 }

@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "クラスターピル",
+    "en": "Cluster Pills"
+  },
+  "description": {
+    "ja": "余白を一定にして詰める",
+    "en": "Pack items with even gaps"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "nav",
+  "tags": [
+    "cluster",
+    "pills"
+  ],
+  "favorite": false,
+  "source_url": "https://smolcss.dev/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

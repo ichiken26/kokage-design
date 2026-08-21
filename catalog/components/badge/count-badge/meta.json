@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "件数バッジ",
+    "en": "Count Badge"
+  },
+  "description": {
+    "ja": "件数を示すバッジ",
+    "en": "A badge that shows a count"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "status",
+  "tags": [
+    "badge",
+    "count"
+  ],
+  "source_url": "https://uiverse.io/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z",
+  "favorite": false
+}

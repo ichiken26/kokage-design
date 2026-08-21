@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "スタックのリズム",
+    "en": "Stack Rhythm"
+  },
+  "description": {
+    "ja": "同じ隙間で積み上げる",
+    "en": "Stack with the same gap"
+  },
+  "genres": [
+    "simple",
+    "editorial"
+  ],
+  "category": "flow",
+  "tags": [
+    "stack",
+    "rhythm"
+  ],
+  "favorite": false,
+  "source_url": "https://every-layout.dev/layouts/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

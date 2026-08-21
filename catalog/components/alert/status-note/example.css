@@ -1,0 +1,11 @@
+aside {
+  max-width: 22rem;
+  padding: 0.9rem 1rem;
+  border-radius: 0.9rem;
+  background: var(--chip);
+  box-shadow: inset 4px 0 0 var(--accent-2);
+}
+
+aside p {
+  margin: 0;
+}

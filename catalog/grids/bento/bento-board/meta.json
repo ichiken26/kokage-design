@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "弁当ボード",
+    "en": "Bento Board"
+  },
+  "description": {
+    "ja": "大小を混ぜたボード",
+    "en": "A board mixing large and small cells"
+  },
+  "genres": [
+    "editorial",
+    "dense"
+  ],
+  "category": "dashboard",
+  "tags": [
+    "bento",
+    "span"
+  ],
+  "favorite": true,
+  "source_url": "https://gridbyexample.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

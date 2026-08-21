@@ -9,7 +9,7 @@
     "q": {
       "type": "string",
       "maxLength": 120,
-      "description": "name と description の部分一致。"
+      "description": "name と description の ja / en 部分一致。"
     },
     "genre": {
       "$ref": "./design.schema.json#/$defs/Genre"

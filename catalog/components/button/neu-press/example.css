@@ -1,0 +1,14 @@
+button {
+  padding: 0.9rem 1.4rem;
+  border: 0;
+  border-radius: 1rem;
+  background: var(--chip);
+  box-shadow: 8px 8px 16px var(--muted), -8px -8px 16px var(--paper);
+  color: var(--muted);
+  font: inherit;
+  font-weight: 700;
+}
+
+button:hover {
+  box-shadow: inset 6px 6px 12px var(--muted), inset -6px -6px 12px var(--paper);
+}

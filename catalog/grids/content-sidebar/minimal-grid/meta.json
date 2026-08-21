@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "最小グリッド",
+    "en": "Minimal Grid"
+  },
+  "description": {
+    "ja": "本文と補足を並べる最小グリッド",
+    "en": "A minimal grid for body and asides"
+  },
+  "genres": [
+    "simple",
+    "editorial"
+  ],
+  "category": "layout",
+  "tags": [
+    "grid",
+    "sidebar"
+  ],
+  "favorite": false,
+  "source_url": "https://gridbyexample.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

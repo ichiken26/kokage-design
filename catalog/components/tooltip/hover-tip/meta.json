@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "ホバーヒント",
+    "en": "Hover Tip"
+  },
+  "description": {
+    "ja": "ホバーとフォーカスで出す補足",
+    "en": "Extra copy on hover and focus"
+  },
+  "genres": [
+    "simple",
+    "editorial"
+  ],
+  "category": "hint",
+  "tags": [
+    "tooltip",
+    "hover"
+  ],
+  "source_url": "https://modern-css.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z",
+  "favorite": false
+}

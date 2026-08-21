@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "フィルターチップ",
+    "en": "Filter Chip"
+  },
+  "description": {
+    "ja": "選択できるチップ",
+    "en": "A selectable chip"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "filter",
+  "tags": [
+    "chip",
+    "button"
+  ],
+  "source_url": "https://uiverse.io/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z",
+  "favorite": false
+}

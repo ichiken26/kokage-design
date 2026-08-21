@@ -26,7 +26,13 @@ describe('HTTP contracts', () => {
 
     expect(response.status).toBe(200)
     expect(body.html).toContain('<button type="button">')
-    expect(body.css).toContain('border: 1px solid currentColor')
+    expect(body.css).toEqual(
+      expect.objectContaining({
+        warm: expect.stringContaining('border: 1px solid currentColor'),
+        mono: expect.any(String),
+        dark: expect.any(String),
+      }),
+    )
   })
 
   it('returns a closed ErrorBody for a missing id', async () => {

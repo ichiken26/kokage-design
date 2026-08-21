@@ -1,0 +1,21 @@
+ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li:not(:last-child)::after {
+  content: "/";
+  margin-inline-start: 0.35rem;
+  color: var(--muted);
+}
+
+a { color: var(--accent-2); }
+a[aria-current] {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}

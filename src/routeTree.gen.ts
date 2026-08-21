@@ -14,10 +14,8 @@ import { Route as LangRouteImport } from './routes/$lang'
 import { Route as McpRouteImport } from './routes/mcp'
 import { Route as OpenapiDotjsonRouteImport } from './routes/openapi[.]json'
 import { Route as LangIndexRouteImport } from './routes/$lang.index'
-import { Route as LangDesignsRouteImport } from './routes/$lang.designs'
+import { Route as LangIdRouteImport } from './routes/$lang.$id'
 import { Route as ApiDesignsRouteImport } from './routes/api.designs'
-import { Route as LangDesignsIndexRouteImport } from './routes/$lang.designs.index'
-import { Route as LangDesignsIdRouteImport } from './routes/$lang.designs.$id'
 import { Route as ApiDesignsIdRouteImport } from './routes/api.designs.$id'
 
 const IndexRoute = IndexRouteImport.update({
@@ -45,25 +43,15 @@ const LangIndexRoute = LangIndexRouteImport.update({
   path: '/',
   getParentRoute: () => LangRoute,
 } as any)
-const LangDesignsRoute = LangDesignsRouteImport.update({
-  id: '/designs',
-  path: '/designs',
+const LangIdRoute = LangIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
   getParentRoute: () => LangRoute,
 } as any)
 const ApiDesignsRoute = ApiDesignsRouteImport.update({
   id: '/api/designs',
   path: '/api/designs',
   getParentRoute: () => rootRouteImport,
-} as any)
-const LangDesignsIndexRoute = LangDesignsIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => LangDesignsRoute,
-} as any)
-const LangDesignsIdRoute = LangDesignsIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => LangDesignsRoute,
 } as any)
 const ApiDesignsIdRoute = ApiDesignsIdRouteImport.update({
   id: '/$id',
@@ -76,22 +64,19 @@ export interface FileRoutesByFullPath {
   '/$lang': typeof LangRouteWithChildren
   '/mcp': typeof McpRoute
   '/openapi.json': typeof OpenapiDotjsonRoute
-  '/$lang/designs': typeof LangDesignsRouteWithChildren
+  '/$lang/$id': typeof LangIdRoute
   '/api/designs': typeof ApiDesignsRouteWithChildren
   '/$lang/': typeof LangIndexRoute
-  '/$lang/designs/$id': typeof LangDesignsIdRoute
   '/api/designs/$id': typeof ApiDesignsIdRoute
-  '/$lang/designs/': typeof LangDesignsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/mcp': typeof McpRoute
   '/openapi.json': typeof OpenapiDotjsonRoute
+  '/$lang/$id': typeof LangIdRoute
   '/api/designs': typeof ApiDesignsRouteWithChildren
   '/$lang': typeof LangIndexRoute
-  '/$lang/designs/$id': typeof LangDesignsIdRoute
   '/api/designs/$id': typeof ApiDesignsIdRoute
-  '/$lang/designs': typeof LangDesignsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -99,12 +84,10 @@ export interface FileRoutesById {
   '/$lang': typeof LangRouteWithChildren
   '/mcp': typeof McpRoute
   '/openapi.json': typeof OpenapiDotjsonRoute
-  '/$lang/designs': typeof LangDesignsRouteWithChildren
+  '/$lang/$id': typeof LangIdRoute
   '/api/designs': typeof ApiDesignsRouteWithChildren
   '/$lang/': typeof LangIndexRoute
-  '/$lang/designs/$id': typeof LangDesignsIdRoute
   '/api/designs/$id': typeof ApiDesignsIdRoute
-  '/$lang/designs/': typeof LangDesignsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -113,34 +96,29 @@ export interface FileRouteTypes {
     | '/$lang'
     | '/mcp'
     | '/openapi.json'
-    | '/$lang/designs'
+    | '/$lang/$id'
     | '/api/designs'
     | '/$lang/'
-    | '/$lang/designs/$id'
     | '/api/designs/$id'
-    | '/$lang/designs/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/mcp'
     | '/openapi.json'
+    | '/$lang/$id'
     | '/api/designs'
     | '/$lang'
-    | '/$lang/designs/$id'
     | '/api/designs/$id'
-    | '/$lang/designs'
   id:
     | '__root__'
     | '/'
     | '/$lang'
     | '/mcp'
     | '/openapi.json'
-    | '/$lang/designs'
+    | '/$lang/$id'
     | '/api/designs'
     | '/$lang/'
-    | '/$lang/designs/$id'
     | '/api/designs/$id'
-    | '/$lang/designs/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -188,11 +166,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LangIndexRouteImport
       parentRoute: typeof LangRoute
     }
-    '/$lang/designs': {
-      id: '/$lang/designs'
-      path: '/designs'
-      fullPath: '/$lang/designs'
-      preLoaderRoute: typeof LangDesignsRouteImport
+    '/$lang/$id': {
+      id: '/$lang/$id'
+      path: '/$id'
+      fullPath: '/$lang/$id'
+      preLoaderRoute: typeof LangIdRouteImport
       parentRoute: typeof LangRoute
     }
     '/api/designs': {
@@ -201,20 +179,6 @@ declare module '@tanstack/react-router' {
       fullPath: '/api/designs'
       preLoaderRoute: typeof ApiDesignsRouteImport
       parentRoute: typeof rootRouteImport
-    }
-    '/$lang/designs/': {
-      id: '/$lang/designs/'
-      path: '/'
-      fullPath: '/$lang/designs/'
-      preLoaderRoute: typeof LangDesignsIndexRouteImport
-      parentRoute: typeof LangDesignsRoute
-    }
-    '/$lang/designs/$id': {
-      id: '/$lang/designs/$id'
-      path: '/$id'
-      fullPath: '/$lang/designs/$id'
-      preLoaderRoute: typeof LangDesignsIdRouteImport
-      parentRoute: typeof LangDesignsRoute
     }
     '/api/designs/$id': {
       id: '/api/designs/$id'
@@ -226,27 +190,13 @@ declare module '@tanstack/react-router' {
   }
 }
 
-interface LangDesignsRouteChildren {
-  LangDesignsIdRoute: typeof LangDesignsIdRoute
-  LangDesignsIndexRoute: typeof LangDesignsIndexRoute
-}
-
-const LangDesignsRouteChildren: LangDesignsRouteChildren = {
-  LangDesignsIdRoute: LangDesignsIdRoute,
-  LangDesignsIndexRoute: LangDesignsIndexRoute,
-}
-
-const LangDesignsRouteWithChildren = LangDesignsRoute._addFileChildren(
-  LangDesignsRouteChildren,
-)
-
 interface LangRouteChildren {
-  LangDesignsRoute: typeof LangDesignsRouteWithChildren
+  LangIdRoute: typeof LangIdRoute
   LangIndexRoute: typeof LangIndexRoute
 }
 
 const LangRouteChildren: LangRouteChildren = {
-  LangDesignsRoute: LangDesignsRouteWithChildren,
+  LangIdRoute: LangIdRoute,
   LangIndexRoute: LangIndexRoute,
 }
 

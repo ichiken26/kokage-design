@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "自動列カード",
+    "en": "Auto Fit Cards"
+  },
+  "description": {
+    "ja": "カード幅を下限にして自動列",
+    "en": "Auto columns from a minimum card width"
+  },
+  "genres": [
+    "simple",
+    "editorial"
+  ],
+  "category": "collection",
+  "tags": [
+    "auto-fit",
+    "cards"
+  ],
+  "favorite": false,
+  "source_url": "https://gridbyexample.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

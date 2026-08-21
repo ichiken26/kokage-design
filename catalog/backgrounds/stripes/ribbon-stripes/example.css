@@ -1,0 +1,15 @@
+section {
+  display: grid;
+  place-items: center;
+  min-width: min(100%, 18rem);
+  min-height: 10rem;
+  border-radius: 1.1rem;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--ink) 0 12px,
+    var(--accent) 12px 24px
+  );
+  color: var(--on-accent);
+}
+
+h1 { margin: 0; background: var(--ink); padding: 0.3rem 0.6rem; }

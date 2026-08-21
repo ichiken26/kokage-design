@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "レンジスライダー",
+    "en": "Range Slider"
+  },
+  "description": {
+    "ja": "量を選ぶスライダー",
+    "en": "A slider for choosing an amount"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "form",
+  "tags": [
+    "range",
+    "slider"
+  ],
+  "source_url": "https://uiverse.io/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z",
+  "favorite": false
+}

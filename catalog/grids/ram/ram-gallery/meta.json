@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "RAMギャラリー",
+    "en": "RAM Gallery"
+  },
+  "description": {
+    "ja": "入る数だけ列を増やす",
+    "en": "Add columns for as many as fit"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "gallery",
+  "tags": [
+    "ram",
+    "auto-fit"
+  ],
+  "favorite": false,
+  "source_url": "https://1linelayouts.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

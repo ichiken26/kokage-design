@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "下線フィールド",
+    "en": "Underline Field"
+  },
+  "description": {
+    "ja": "ラベルと一体の下線インプット",
+    "en": "An underline input bound to its label"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "form",
+  "tags": [
+    "input",
+    "label"
+  ],
+  "favorite": false,
+  "source_url": "https://uiverse.io/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

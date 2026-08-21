@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "閉じるアイコン",
+    "en": "Close Icon"
+  },
+  "description": {
+    "ja": "交差する閉じる印",
+    "en": "A crossing close mark"
+  },
+  "genres": [
+    "simple",
+    "brutalist"
+  ],
+  "category": "icon",
+  "tags": [
+    "close",
+    "stroke"
+  ],
+  "favorite": false,
+  "source_url": "https://css.gg/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

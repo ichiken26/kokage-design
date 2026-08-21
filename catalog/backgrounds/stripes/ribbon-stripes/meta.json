@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "リボンストライプ",
+    "en": "Ribbon Stripes"
+  },
+  "description": {
+    "ja": "斜め縞の帯",
+    "en": "A band of diagonal stripes"
+  },
+  "genres": [
+    "brutalist",
+    "editorial"
+  ],
+  "category": "surface",
+  "tags": [
+    "stripes",
+    "ribbon"
+  ],
+  "favorite": false,
+  "source_url": "https://heropatterns.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

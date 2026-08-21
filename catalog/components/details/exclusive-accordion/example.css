@@ -1,0 +1,17 @@
+section {
+  display: grid;
+  gap: 0.5rem;
+  min-width: min(100%, 22rem);
+}
+
+details {
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.85rem;
+  background: var(--paper);
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 700;
+}

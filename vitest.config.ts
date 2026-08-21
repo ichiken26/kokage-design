@@ -12,4 +12,7 @@ export default defineConfig({
     cloudflareTest({ wrangler: { configPath: './wrangler.jsonc' } }),
     tanstackStart(),
   ],
+  test: {
+    include: ['src/tests/**/*.test.ts'],
+  },
 })

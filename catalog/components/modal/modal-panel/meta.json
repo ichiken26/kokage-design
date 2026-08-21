@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "モーダルパネル",
+    "en": "Modal Panel"
+  },
+  "description": {
+    "ja": "背面を落として重ねるモーダル",
+    "en": "A modal that dims the back"
+  },
+  "genres": [
+    "editorial",
+    "simple"
+  ],
+  "category": "modal",
+  "tags": [
+    "dialog",
+    "modal"
+  ],
+  "source_url": "https://modern-css.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z",
+  "favorite": false
+}

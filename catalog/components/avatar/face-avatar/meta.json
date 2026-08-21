@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "顔アバター",
+    "en": "Face Avatar"
+  },
+  "description": {
+    "ja": "頭文字のアバター",
+    "en": "An initial avatar"
+  },
+  "genres": [
+    "simple",
+    "editorial"
+  ],
+  "category": "media",
+  "tags": [
+    "avatar",
+    "initials"
+  ],
+  "source_url": "https://uiverse.io/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z",
+  "favorite": false
+}

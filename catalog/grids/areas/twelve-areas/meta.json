@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "12領域",
+    "en": "Twelve Areas"
+  },
+  "description": {
+    "ja": "名前付き領域でページを組む",
+    "en": "Compose a page with named areas"
+  },
+  "genres": [
+    "editorial",
+    "dense"
+  ],
+  "category": "page",
+  "tags": [
+    "areas",
+    "named"
+  ],
+  "favorite": false,
+  "source_url": "https://gridbyexample.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

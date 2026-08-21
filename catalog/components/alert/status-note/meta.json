@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "状態メモ",
+    "en": "Status Note"
+  },
+  "description": {
+    "ja": "補足を aside で目立たせる",
+    "en": "Call out a note with aside"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "callout",
+  "tags": [
+    "aside",
+    "status"
+  ],
+  "favorite": false,
+  "source_url": "https://codefronts.com/components/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "検索フィールド",
+    "en": "Search Field"
+  },
+  "description": {
+    "ja": "検索用の入力窓",
+    "en": "An input for search"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "form",
+  "tags": [
+    "search",
+    "input"
+  ],
+  "source_url": "https://uiverse.io/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z",
+  "favorite": false
+}

@@ -1,0 +1,21 @@
+export const referenceLinks = [
+  { href: 'https://uiverse.io/', label: 'Uiverse' },
+  { href: 'https://codefronts.com/components/', label: 'Code Fronts' },
+  { href: 'https://open-props.style/', label: 'Open Props' },
+  { href: 'https://css.gg/', label: 'css.gg' },
+  { href: 'https://neumorphism.io/', label: 'Neumorphism' },
+  { href: 'https://getcssscan.com/', label: 'CSS Scan' },
+  {
+    href: 'https://tympanus.net/codrops/css_reference/',
+    label: 'Codrops CSS Reference',
+  },
+  { href: 'https://smolcss.dev/', label: 'SmolCSS' },
+  { href: 'https://flexboxpatterns.com/', label: 'Flexbox Patterns' },
+  { href: 'https://gridbyexample.com/', label: 'Grid by Example' },
+  { href: 'https://modern-css.com/', label: 'Modern CSS' },
+  { href: 'https://animista.net/', label: 'Animista' },
+  { href: 'https://1linelayouts.com/', label: '1-Line Layouts' },
+  { href: 'https://every-layout.dev/layouts/', label: 'Every Layout' },
+  { href: 'https://heropatterns.com/', label: 'Hero Patterns' },
+  { href: 'https://haikei.app/', label: 'Haikei' },
+] as const

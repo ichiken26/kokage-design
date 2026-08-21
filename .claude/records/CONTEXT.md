@@ -5,7 +5,7 @@
 - CSS Design Book: TanStack Start + Cloudflare Workers、catalog ファイル永続化、D1 なし
 - 公開 HTTP: `GET /api/designs`、`GET /api/designs/{id}`、`GET /openapi.json`
 - MCP: 同一 Worker の `POST /mcp`、`search_designs` と `get_design` の2件のみ
-- UI: `/{ja|en}`、`/{ja|en}/designs`、`/{ja|en}/designs/{id}`
+- UI: `/{ja|en}`、`/{ja|en}/{id}`
 - Preview: sandboxed iframe + srcdoc + CSP、保存 HTML/CSS は非信頼
 
 進捗 ->

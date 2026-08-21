@@ -1,0 +1,26 @@
+:root {
+  --ink: #111;
+  --paper: #fff;
+  --accent: #111;
+  --accent-2: #111;
+  --on-accent: #fff;
+  --muted: #6b6b6b;
+  --line: #cfcfcf;
+  --chip: #e6e6e6;
+}
+
+button {
+  padding: 0.85rem 1.35rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+
+button:hover {
+  background: var(--ink);
+  color: var(--on-accent);
+}

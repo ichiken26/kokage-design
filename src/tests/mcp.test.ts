@@ -87,7 +87,16 @@ describe('MCP Streamable HTTP contracts', () => {
     expect(output.id).toBe('ghost-button')
     expect(output.design_type).toEqual({ component: 'button' })
     expect(output.HTML_example).toContain('<button type="button">')
-    expect(output.CSS_example).toContain('border: 1px solid currentColor')
+    expect(output.CSS_example).toEqual(
+      expect.objectContaining({
+        warm: expect.stringContaining('border: 1px solid currentColor'),
+      }),
+    )
+    expect(output.colors).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({ id: 'warm', is_default: true }),
+      ]),
+    )
     expect(output).not.toHaveProperty('html')
     expect(output).not.toHaveProperty('created_at')
   })

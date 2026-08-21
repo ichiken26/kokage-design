@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "パルスドット",
+    "en": "Pulse Dot"
+  },
+  "description": {
+    "ja": "状態を示す脈打つ点",
+    "en": "A pulsing status dot"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "status",
+  "tags": [
+    "pulse",
+    "dot"
+  ],
+  "favorite": false,
+  "source_url": "https://animista.net/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

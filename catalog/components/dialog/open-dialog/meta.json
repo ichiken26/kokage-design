@@ -1,0 +1,23 @@
+{
+  "name": {
+    "ja": "オープンダイアログ",
+    "en": "Open Dialog"
+  },
+  "description": {
+    "ja": "open属性で表示するネイティブダイアログ",
+    "en": "A native dialog shown with the open attribute"
+  },
+  "genres": [
+    "editorial",
+    "simple"
+  ],
+  "category": "overlay",
+  "tags": [
+    "dialog",
+    "modal"
+  ],
+  "favorite": false,
+  "source_url": "https://modern-css.com/",
+  "created_at": "2026-08-21T00:00:00Z",
+  "updated_at": "2026-08-21T00:00:00Z"
+}

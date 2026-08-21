@@ -2,6 +2,7 @@ import { Validator } from '@cfworker/json-schema'
 import type { Schema, ValidationResult } from '@cfworker/json-schema'
 
 import catalogEntryJson from '../../prompts/schemas/catalog-entry.schema.json'
+import colorEntryJson from '../../prompts/schemas/color-entry.schema.json'
 import designJson from '../../prompts/schemas/design.schema.json'
 import errorJson from '../../prompts/schemas/error.schema.json'
 import mcpDesignSummaryJson from '../../prompts/schemas/mcp-design-summary.schema.json'
@@ -9,6 +10,7 @@ import mcpDesignJson from '../../prompts/schemas/mcp-design.schema.json'
 import searchQueryJson from '../../prompts/schemas/search-query.schema.json'
 
 import type { CatalogEntry } from './generated/catalog-entry'
+import type { ColorEntry } from './generated/color-entry'
 import type { Design } from './generated/design'
 import type { ErrorBody } from './generated/error'
 import type { McpDesignSummary } from './generated/mcp-design-summary'
@@ -18,6 +20,7 @@ import type { SearchQuery } from './generated/search-query'
 const schemas = [
   designJson,
   catalogEntryJson,
+  colorEntryJson,
   searchQueryJson,
   mcpDesignJson,
   mcpDesignSummaryJson,
@@ -34,6 +37,7 @@ function createValidator(schema: Schema): Validator {
 
 const validators = {
   catalogEntry: createValidator(catalogEntryJson as Schema),
+  colorEntry: createValidator(colorEntryJson as Schema),
   design: createValidator(designJson as Schema),
   error: createValidator(errorJson as Schema),
   mcpDesign: createValidator(mcpDesignJson as Schema),
@@ -43,6 +47,7 @@ const validators = {
 
 export const schemaDocuments = {
   catalogEntry: catalogEntryJson,
+  colorEntry: colorEntryJson,
   design: designJson,
   error: errorJson,
   mcpDesign: mcpDesignJson,
@@ -52,6 +57,10 @@ export const schemaDocuments = {
 
 export function validateCatalogEntry(value: unknown): value is CatalogEntry {
   return validators.catalogEntry.validate(value).valid
+}
+
+export function validateColorEntry(value: unknown): value is ColorEntry {
+  return validators.colorEntry.validate(value).valid
 }
 
 export function validateDesign(value: unknown): value is Design {

@@ -10,6 +10,35 @@ function convertSearchValue(key: string, value: unknown): unknown {
   return value
 }
 
+export function hasUiFilters(query: SearchQuery): boolean {
+  return Boolean(
+    query.q ||
+      query.genre ||
+      query.category ||
+      query.tag ||
+      query.favorite !== undefined ||
+      query.design_type_kind ||
+      query.design_type_name,
+  )
+}
+
+export function catalogHref(
+  language: string,
+  query: SearchQuery = {},
+  id?: string,
+): string {
+  const path = id ? `/${language}/${id}` : `/${language}`
+  const params = new URLSearchParams()
+  if (query.q) params.set('q', query.q)
+  if (query.genre) params.set('genre', query.genre)
+  if (query.category) params.set('category', query.category)
+  if (query.tag) params.set('tag', query.tag)
+  if (query.design_type_kind) params.set('design_type_kind', query.design_type_kind)
+  if (query.design_type_name) params.set('design_type_name', query.design_type_name)
+  const qs = params.toString()
+  return qs ? `${path}?${qs}` : path
+}
+
 export function validateUiSearch(search: Record<string, unknown>): SearchQuery {
   const converted = Object.fromEntries(
     Object.entries(search).map(([key, value]) => [
@@ -20,3 +49,4 @@ export function validateUiSearch(search: Record<string, unknown>): SearchQuery {
   if (!validateSearchQuery(converted)) throw new Error('Invalid search query')
   return converted
 }
+
