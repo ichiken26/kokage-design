@@ -68,10 +68,15 @@ describe('MCP Streamable HTTP contracts', () => {
     const output = structuredContent(body) as {
       items: Array<Record<string, unknown>>
       total: number
+      search_url: string
     }
 
     expect(output.total).toBe(1)
     expect(output.items[0]?.id).toBe('ghost-button')
+    expect(output.search_url).toBe('https://example.test/ja?genre=chic')
+    expect(output.items[0]?.detail_url).toBe(
+      'https://example.test/ja/ghost-button?genre=chic',
+    )
     expect(JSON.stringify(output)).not.toMatch(
       /HTML_example|CSS_example|"html"|"css"/,
     )

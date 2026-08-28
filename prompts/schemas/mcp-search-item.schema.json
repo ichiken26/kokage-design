@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kokage.local/schemas/mcp-search-item.schema.json",
+  "title": "McpSearchItem",
+  "description": "MCP / WebMCP の検索結果1件。コード全文は載せず、カタログ詳細ページへの絶対URLを含む。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "description",
+    "genres",
+    "design_type",
+    "category",
+    "tags",
+    "favorite",
+    "detail_url"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "$ref": "./design.schema.json#/$defs/LocalizedName"
+    },
+    "description": {
+      "$ref": "./design.schema.json#/$defs/LocalizedDescription"
+    },
+    "genres": {
+      "$ref": "./design.schema.json#/$defs/Genres"
+    },
+    "design_type": {
+      "$ref": "./design.schema.json#/$defs/DesignType"
+    },
+    "category": {
+      "type": "string"
+    },
+    "tags": {
+      "$ref": "./design.schema.json#/$defs/Tags"
+    },
+    "favorite": {
+      "type": "boolean"
+    },
+    "detail_url": {
+      "type": "string",
+      "description": "同じ検索条件を保持したカタログ詳細ページの絶対URL。"
+    }
+  }
+}

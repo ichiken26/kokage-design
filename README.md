@@ -46,7 +46,7 @@ HTTP は読み取り専用です。
 
 MCP は同一 Worker の `POST /mcp` にある stateless Streamable HTTP です。
 
-- `search_designs`: `SearchQuery` によるコードなし検索
+- `search_designs`: `SearchQuery` によるコードなし検索。`search_url` と各 `items[].detail_url` にカタログの絶対URLを返す
 - `get_design`: `HTML_example` / `CSS_example` を含む1件
 
 入力・出力の正本は `prompts/schemas/` です。型は `npm run generate-contracts`、MCP schema は `webmcp.openapi.yaml` から build 時に生成します。

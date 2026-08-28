@@ -1,14 +1,14 @@
 openapi: 3.1.0
 info:
   title: CSS Design Book MCP / WebMCP
-  version: 0.1.0
+  version: 0.2.0
   description: |
     同一 Worker の `/mcp`（Streamable HTTP）が Tool の実体。
     WebMCP は Cloudflare の Site MCP Server Pack が `tools/list` を読み、
     ブラウザの modelContext へ登録する。アプリは registerTool しない。
 
     Tool は2つだけ。
-    - search_designs: 索引。コードなし
+    - search_designs: 索引。コードなし。検索結果ページURLと各詳細URLを返す
     - get_design: 構造化JSON。HTML_example と CSS_example を含む
 x-mcp:
   transport: streamable-http
@@ -50,6 +50,8 @@ paths:
       summary: デザインを探す
       description: |
         x-mcp-tool。コード全文は返さない。
+        search_url は同じ検索条件を再現するカタログURL。
+        各 item の detail_url は同じ検索条件を保持した詳細ページURL。
         候補の id を得たら get_design を呼ぶ。
       x-mcp-tool: search_designs
       requestBody:
@@ -60,21 +62,24 @@ paths:
               $ref: "./search-query.schema.json"
       responses:
         "200":
-          description: 要約配列
+          description: カタログURL付き検索結果
           content:
             application/json:
               schema:
                 type: object
                 additionalProperties: false
-                required: [items, total]
+                required: [items, total, search_url]
                 properties:
                   items:
                     type: array
                     items:
-                      $ref: "./mcp-design-summary.schema.json"
+                      $ref: "./mcp-search-item.schema.json"
                   total:
                     type: integer
                     minimum: 0
+                  search_url:
+                    type: string
+                    description: 同じ検索条件を再現するカタログ検索結果ページの絶対URL。
   /mcp/tools/get_design:
     post:
       operationId: get_design

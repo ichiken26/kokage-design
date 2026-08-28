@@ -9,27 +9,65 @@ import { env } from 'cloudflare:workers'
 import { mcpSchemas } from 'virtual:api-specs'
 
 import { getDesign, searchDesigns } from '../application/designs'
+import type { SearchQuery } from '../contracts/generated/search-query'
 import { toMcpDesign } from '../contracts/mappers'
 import { validateSearchQuery } from '../contracts/schemas'
+
+const publicLanguage = 'ja'
+const publicFilterKeys = [
+  'q',
+  'genre',
+  'category',
+  'tag',
+  'design_type_kind',
+  'design_type_name',
+] as const satisfies ReadonlyArray<keyof SearchQuery>
 
 function jsonContent(value: object) {
   return [{ type: 'text' as const, text: JSON.stringify(value) }]
 }
 
-function buildMcpServer(): McpServer {
+function publicCatalogUrl(
+  origin: string,
+  query: SearchQuery,
+  id?: string,
+): string {
+  const path = id
+    ? `/${publicLanguage}/${encodeURIComponent(id)}`
+    : `/${publicLanguage}`
+  const url = new URL(path, origin)
+  for (const key of publicFilterKeys) {
+    const value = query[key]
+    if (typeof value === 'string' && value) url.searchParams.set(key, value)
+  }
+  if (query.favorite !== undefined) {
+    url.searchParams.set('favorite', String(query.favorite))
+  }
+  return url.href
+}
+
+function buildMcpServer(origin: string): McpServer {
   const server = new McpServer({ name: 'css-design-book', version: '1.0.0' })
 
   server.registerTool(
     'search_designs',
     {
       description:
-        'Search the design catalog without source code. Call get_design when code is needed. The single design_type key identifies whether a result is a component, layout, grid, or another kind.',
+        'Search the design catalog without source code. Returns a search_url plus a detail_url for every result. Call get_design when code is needed. The single design_type key identifies whether a result is a component, layout, grid, or another kind.',
       inputSchema: fromJsonSchema(mcpSchemas.searchQuery),
       outputSchema: fromJsonSchema(mcpSchemas.mcpSearchResult),
     },
     (input) => {
       if (!validateSearchQuery(input)) throw new Error('Invalid search query')
-      const output = searchDesigns(input)
+      const result = searchDesigns(input)
+      const output = {
+        items: result.items.map((item) => ({
+          ...item,
+          detail_url: publicCatalogUrl(origin, input, item.id),
+        })),
+        total: result.total,
+        search_url: publicCatalogUrl(origin, input),
+      }
       return { content: jsonContent(output), structuredContent: output }
     },
   )
@@ -59,11 +97,6 @@ function buildMcpServer(): McpServer {
   return server
 }
 
-const handler = createMcpHandler(buildMcpServer, {
-  legacy: 'stateless',
-  responseMode: 'json',
-})
-
 function allowedHostnames(request: Request): string[] {
   const configured = (env.MCP_ALLOWED_HOSTS ?? '')
     .split(',')
@@ -90,5 +123,12 @@ export function handleMcpRequest(request: Request): Promise<Response> {
   const rejected =
     hostHeaderValidationResponse(request, allowed) ??
     originValidationResponse(request, allowed)
-  return rejected ? Promise.resolve(rejected) : handler.fetch(request)
+  if (rejected) return Promise.resolve(rejected)
+
+  const origin = new URL(request.url).origin
+  const handler = createMcpHandler(() => buildMcpServer(origin), {
+    legacy: 'stateless',
+    responseMode: 'json',
+  })
+  return handler.fetch(request)
 }
