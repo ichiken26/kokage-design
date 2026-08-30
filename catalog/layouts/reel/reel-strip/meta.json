@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "リール帯",
+    "en": "Reel Strip"
+  },
+  "description": {
+    "ja": "横に流して見る帯。Every Layout の reel の考え方",
+    "en": "A horizontal scrolling strip, in the reel spirit"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "reel",
+  "tags": [
+    "scroll",
+    "layout"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

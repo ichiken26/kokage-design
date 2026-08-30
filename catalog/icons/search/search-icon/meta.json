@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "検索アイコン",
+    "en": "Search Icon"
+  },
+  "description": {
+    "ja": "円と線だけの検索マーク",
+    "en": "A search mark from a circle and a line"
+  },
+  "genres": [
+    "simple"
+  ],
+  "category": "search",
+  "tags": [
+    "svg",
+    "find"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "パルススケルトン",
+    "en": "Pulse Skeleton"
+  },
+  "description": {
+    "ja": "読込中を示す帯。中身は空のまま動く",
+    "en": "Empty bars that pulse while content loads"
+  },
+  "genres": [
+    "simple",
+    "soft"
+  ],
+  "category": "skeleton",
+  "tags": [
+    "loading",
+    "placeholder"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

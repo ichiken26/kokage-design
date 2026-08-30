@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "四分割",
+    "en": "Quartet"
+  },
+  "description": {
+    "ja": "同じ大きさの四つの枠",
+    "en": "Four equal frames"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "bento",
+  "tags": [
+    "grid",
+    "four"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

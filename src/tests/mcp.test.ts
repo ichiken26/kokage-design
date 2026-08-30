@@ -63,7 +63,7 @@ describe('MCP Streamable HTTP contracts', () => {
   it('returns code-free summaries from search_designs', async () => {
     const { body } = await callMcp('tools/call', {
       name: 'search_designs',
-      arguments: { genre: 'chic' },
+      arguments: { genre: 'chic', limit: 50 },
     })
     const output = structuredContent(body) as {
       items: Array<Record<string, unknown>>
@@ -71,12 +71,12 @@ describe('MCP Streamable HTTP contracts', () => {
       search_url: string
     }
 
-    expect(output.total).toBe(1)
-    expect(output.items[0]?.id).toBe('ghost-button')
+    expect(output.total).toBeGreaterThanOrEqual(1)
+    expect(output.items.map((item) => item.id)).toContain('ghost-button')
     expect(output.search_url).toBe('https://example.test/ja?genre=chic')
-    expect(output.items[0]?.detail_url).toBe(
-      'https://example.test/ja/ghost-button?genre=chic',
-    )
+    expect(
+      output.items.find((item) => item.id === 'ghost-button')?.detail_url,
+    ).toBe('https://example.test/ja/ghost-button?genre=chic')
     expect(JSON.stringify(output)).not.toMatch(
       /HTML_example|CSS_example|"html"|"css"/,
     )
@@ -90,6 +90,7 @@ describe('MCP Streamable HTTP contracts', () => {
     const output = structuredContent(body)
 
     expect(output.id).toBe('ghost-button')
+    expect(output.url).toBe('https://example.test/ja/ghost-button')
     expect(output.design_type).toEqual({ component: 'button' })
     expect(output.HTML_example).toContain('<button type="button">')
     expect(output.CSS_example).toEqual(

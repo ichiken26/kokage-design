@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "角の印",
+    "en": "Corner Mark"
+  },
+  "description": {
+    "ja": "角に置く短い印",
+    "en": "A short mark that sits on a corner"
+  },
+  "genres": [
+    "brutalist",
+    "dense"
+  ],
+  "category": "badge",
+  "tags": [
+    "stamp",
+    "new"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

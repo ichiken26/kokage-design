@@ -1,0 +1,18 @@
+p {
+  display: flex;
+  gap: 0.35rem;
+  margin: 0;
+  color: var(--ink);
+}
+
+kbd {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.7rem;
+  padding: 0.2rem 0.45rem;
+  border: 1px solid var(--line);
+  border-bottom-width: 3px;
+  border-radius: 0.4rem;
+  background: var(--paper);
+  font: 700 0.85rem ui-monospace, monospace;
+}

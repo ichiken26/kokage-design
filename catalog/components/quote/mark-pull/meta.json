@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "マーク引用",
+    "en": "Mark Pull"
+  },
+  "description": {
+    "ja": "本文中の mark を大きくする",
+    "en": "A pull that enlarges a marked phrase"
+  },
+  "genres": [
+    "editorial",
+    "chic"
+  ],
+  "category": "quote",
+  "tags": [
+    "mark",
+    "prose"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

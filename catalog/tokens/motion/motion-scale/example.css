@@ -1,0 +1,25 @@
+:root {
+  --motion-fast: 180ms;
+  --motion-slow: 900ms;
+}
+
+ul {
+  display: grid;
+  gap: 0.7rem;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: slide var(--motion-fast) ease-in-out infinite alternate;
+}
+
+.slow { animation-duration: var(--motion-slow); }
+
+@keyframes slide {
+  to { transform: translateX(2.2rem); }
+}

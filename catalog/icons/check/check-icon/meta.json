@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "チェックアイコン",
+    "en": "Check Icon"
+  },
+  "description": {
+    "ja": "折れ線だけの完了マーク",
+    "en": "A completion mark from one polyline"
+  },
+  "genres": [
+    "simple"
+  ],
+  "category": "check",
+  "tags": [
+    "svg",
+    "done"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

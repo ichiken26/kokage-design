@@ -44,14 +44,19 @@ function matchesQuery(design: Design, query: SearchQuery): boolean {
   return matchesDesignType(design, query)
 }
 
-export function searchDesigns(query: SearchQuery = {}): DesignSearchResult {
+export function searchDesigns(
+  query: SearchQuery = {},
+  origin?: string,
+): DesignSearchResult {
   const matches = readAllDesigns().filter((design) =>
     matchesQuery(design, query),
   )
   const offset = query.offset ?? 0
   const limit = query.limit ?? 20
   return {
-    items: matches.slice(offset, offset + limit).map(toDesignSummary),
+    items: matches
+      .slice(offset, offset + limit)
+      .map((design) => toDesignSummary(design, origin)),
     total: matches.length,
   }
 }

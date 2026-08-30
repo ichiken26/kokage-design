@@ -1,0 +1,15 @@
+article {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  max-width: 36ch;
+  color: var(--ink);
+  font-family: Palatino, Georgia, serif;
+}
+
+h1, p { margin: 0; }
+h1 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}

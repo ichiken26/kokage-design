@@ -1,0 +1,23 @@
+ul {
+  display: flex;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  margin-left: -0.55rem;
+  border: 2px solid var(--paper);
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+
+li:first-child { margin-left: 0; }
+li:nth-child(2) { background: var(--accent-2); }
+li:nth-child(3) { background: var(--muted); }

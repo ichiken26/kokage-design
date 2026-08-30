@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "星評価",
+    "en": "Star Rating"
+  },
+  "description": {
+    "ja": "ラジオだけで付ける5段階の星",
+    "en": "A five-star rating made of radio inputs"
+  },
+  "genres": [
+    "soft",
+    "simple"
+  ],
+  "category": "rating",
+  "tags": [
+    "radio",
+    "star"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

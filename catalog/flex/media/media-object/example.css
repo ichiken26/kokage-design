@@ -1,11 +1,14 @@
 article {
-  display: flex;
-  gap: 1rem;
-  align-items: flex-start;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 1rem;
+  row-gap: 0.2rem;
+  align-items: start;
   max-width: 26rem;
 }
 
 .thumb {
+  grid-row: 1 / span 2;
   display: grid;
   place-items: center;
   width: 3.2rem;

@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "メールアイコン",
+    "en": "Mail Icon"
+  },
+  "description": {
+    "ja": "封筒の輪郭だけの印",
+    "en": "A mail mark from an envelope outline"
+  },
+  "genres": [
+    "simple"
+  ],
+  "category": "mail",
+  "tags": [
+    "svg",
+    "post"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

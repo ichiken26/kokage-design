@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "編集アラート",
+    "en": "Editorial Alert"
+  },
+  "description": {
+    "ja": "本文幅と見出しの対",
+    "en": "Measure against a heading"
+  },
+  "genres": [
+    "editorial"
+  ],
+  "category": "alert",
+  "tags": [
+    "prose",
+    "alert"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

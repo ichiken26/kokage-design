@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 describe('HTTP contracts', () => {
   it('returns a code-free summary list', async () => {
     const response = await workerExports.default.fetch(
-      'https://example.test/api/designs?genre=chic',
+      'https://example.test/api/designs?genre=chic&limit=50',
     )
     const body = await response.json<{
       items: Array<Record<string, unknown>>
@@ -12,8 +12,10 @@ describe('HTTP contracts', () => {
     }>()
 
     expect(response.status).toBe(200)
-    expect(body.total).toBe(1)
-    expect(body.items[0]?.id).toBe('ghost-button')
+    expect(body.total).toBeGreaterThanOrEqual(1)
+    expect(body.items.map((item) => item.id)).toContain('ghost-button')
+    const ghost = body.items.find((item) => item.id === 'ghost-button')
+    expect(ghost?.url).toBe('https://example.test/ja/ghost-button')
     expect(body.items[0]).not.toHaveProperty('html')
     expect(body.items[0]).not.toHaveProperty('css')
   })

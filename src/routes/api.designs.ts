@@ -20,7 +20,9 @@ export const Route = createFileRoute('/api/designs')({
             400,
           )
         }
-        return jsonResponse(searchDesigns(query))
+        return jsonResponse(
+          searchDesigns(query, new URL(request.url).origin),
+        )
       },
     },
   },

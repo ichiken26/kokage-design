@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "罫線の空",
+    "en": "Ruled Blank"
+  },
+  "description": {
+    "ja": "ノート罫の上に空の案内",
+    "en": "Empty copy on a ruled notebook field"
+  },
+  "genres": [
+    "editorial",
+    "soft"
+  ],
+  "category": "empty",
+  "tags": [
+    "ruled",
+    "blank"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

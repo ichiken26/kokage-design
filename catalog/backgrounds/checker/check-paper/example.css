@@ -1,0 +1,14 @@
+section {
+  display: grid;
+  place-items: center;
+  min-width: min(100%, 18rem);
+  min-height: 10rem;
+  border-radius: 1.1rem;
+  background-color: var(--paper);
+  background-image:
+    repeating-conic-gradient(var(--chip) 0 25%, transparent 0 50%);
+  background-size: 22px 22px;
+  color: var(--ink);
+}
+
+h1 { margin: 0; font-size: 1.2rem; }

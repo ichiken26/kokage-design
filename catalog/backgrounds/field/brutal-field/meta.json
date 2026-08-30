@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "ブルータル場",
+    "en": "Brutal Field"
+  },
+  "description": {
+    "ja": "太い枠と大文字",
+    "en": "Thick rules and uppercase"
+  },
+  "genres": [
+    "brutalist"
+  ],
+  "category": "field",
+  "tags": [
+    "stamp",
+    "field"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

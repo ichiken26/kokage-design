@@ -13,7 +13,8 @@
     "design_type",
     "category",
     "tags",
-    "favorite"
+    "favorite",
+    "url"
   ],
   "properties": {
     "id": { "type": "string" },
@@ -29,6 +30,11 @@
     "tags": {
       "$ref": "./design.schema.json#/$defs/Tags"
     },
-    "favorite": { "type": "boolean" }
+    "favorite": { "type": "boolean" },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "description": "公開詳細ページ。例: http://localhost:3000/ja/arrow-pair"
+    }
   }
 }

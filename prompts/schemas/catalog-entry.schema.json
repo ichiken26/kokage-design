@@ -36,10 +36,6 @@
     "favorite": {
       "type": "boolean"
     },
-    "source_url": {
-      "type": ["string", "null"],
-      "maxLength": 500
-    },
     "created_at": {
       "type": "string",
       "format": "date-time",

@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "シックタブ",
+    "en": "Chic Tabs"
+  },
+  "description": {
+    "ja": "セリフと細い線の完成例",
+    "en": "Serif type and a thin rule"
+  },
+  "genres": [
+    "chic"
+  ],
+  "category": "tabs",
+  "tags": [
+    "silk",
+    "tabs"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

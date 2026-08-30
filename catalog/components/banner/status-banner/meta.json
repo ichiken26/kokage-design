@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "状態バナー",
+    "en": "Status Banner"
+  },
+  "description": {
+    "ja": "注意を左線で示す aside",
+    "en": "An aside with a left rule for status copy"
+  },
+  "genres": [
+    "soft",
+    "simple"
+  ],
+  "category": "banner",
+  "tags": [
+    "aside",
+    "notice"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

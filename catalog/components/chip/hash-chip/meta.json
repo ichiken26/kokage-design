@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "ハッシュチップ",
+    "en": "Hash Chip"
+  },
+  "description": {
+    "ja": "先頭に印を付けた短い語",
+    "en": "A short word led by a hash mark"
+  },
+  "genres": [
+    "dense",
+    "simple"
+  ],
+  "category": "chip",
+  "tags": [
+    "tag",
+    "hash"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

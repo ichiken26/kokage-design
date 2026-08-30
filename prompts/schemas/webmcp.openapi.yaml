@@ -123,6 +123,7 @@ paths:
                     category: button
                     tags: [ghost, border]
                     favorite: false
+                    url: https://example.test/ja/ghost-button
                     HTML_example: "<button type=\"button\">Save</button>"
                     CSS_example:
                       warm: ":root{--ink:#241c16}\nbutton{border:1px solid currentColor;background:transparent}"
@@ -132,7 +133,6 @@ paths:
                       - id: warm
                         is_default: true
                         color_name: { ja: 暖色, en: Warm }
-                    source_url: null
 components:
   schemas:
     JsonRpcRequest:

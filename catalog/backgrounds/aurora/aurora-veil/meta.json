@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "オーロラベール",
+    "en": "Aurora Veil"
+  },
+  "description": {
+    "ja": "大きな色面が重なるベール",
+    "en": "Soft color washes stacked as a veil"
+  },
+  "genres": [
+    "soft",
+    "editorial"
+  ],
+  "category": "aurora",
+  "tags": [
+    "gradient",
+    "wash"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

@@ -1,0 +1,19 @@
+p {
+  width: max-content;
+  margin: 0;
+  padding: 0.7rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--chip);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  animation: kit-move 1.8s ease-in-out infinite;
+}
+
+@keyframes kit-move {
+  50% { transform: translateY(-0.28rem); opacity: 0.7; }
+}

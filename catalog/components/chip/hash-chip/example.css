@@ -1,0 +1,16 @@
+p {
+  display: inline-flex;
+  gap: 0.15rem;
+  margin: 0;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.3rem;
+  background: var(--chip);
+  color: var(--ink);
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+}
+
+p::before {
+  content: "#";
+  color: var(--accent);
+}

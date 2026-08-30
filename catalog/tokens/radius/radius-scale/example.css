@@ -1,0 +1,22 @@
+:root {
+  --radius-1: 0.25rem;
+  --radius-2: 0.7rem;
+  --radius-3: 999px;
+}
+
+ul {
+  display: flex;
+  gap: 0.65rem;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  width: 2.4rem;
+  height: 2.4rem;
+  background: var(--ink);
+}
+
+.r1 { border-radius: var(--radius-1); }
+.r2 { border-radius: var(--radius-2); }
+.r3 { border-radius: var(--radius-3); }

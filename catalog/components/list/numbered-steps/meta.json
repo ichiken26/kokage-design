@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "番号手順",
+    "en": "Numbered Steps"
+  },
+  "description": {
+    "ja": "大きな番号で踏む手順",
+    "en": "Steps led by large numbers"
+  },
+  "genres": [
+    "editorial",
+    "simple"
+  ],
+  "category": "list",
+  "tags": [
+    "ol",
+    "index"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

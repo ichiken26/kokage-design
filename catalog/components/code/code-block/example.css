@@ -1,0 +1,13 @@
+pre {
+  margin: 0;
+  padding: 0.9rem 1rem;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+code {
+  font: 0.9rem/1.5 ui-monospace, monospace;
+}

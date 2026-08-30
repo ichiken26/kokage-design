@@ -45,7 +45,6 @@ export interface CatalogEntry {
   category: string;
   tags: Tags;
   favorite: boolean;
-  source_url?: string | null;
   /**
    * 収録時に meta.json へ手で書く。実行時に now() しない。
    */

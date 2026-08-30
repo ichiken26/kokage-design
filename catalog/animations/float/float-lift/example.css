@@ -1,0 +1,14 @@
+article {
+  width: max-content;
+  padding: 0.85rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 700;
+  animation: lift 2.4s ease-in-out infinite;
+}
+
+@keyframes lift {
+  50% { transform: translateY(-0.35rem); }
+}

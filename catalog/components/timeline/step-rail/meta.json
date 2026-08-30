@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "手順レール",
+    "en": "Step Rail"
+  },
+  "description": {
+    "ja": "番号付きの縦手順。線でつなぐ",
+    "en": "A numbered vertical sequence joined by a line"
+  },
+  "genres": [
+    "editorial",
+    "simple"
+  ],
+  "category": "timeline",
+  "tags": [
+    "steps",
+    "list"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

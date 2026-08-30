@@ -1,0 +1,16 @@
+p {
+  width: max-content;
+  margin: 0;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--accent);
+  border-radius: 0.5rem;
+  background: var(--chip);
+  color: var(--ink);
+  font-weight: 700;
+  animation: shake 0.55s ease-in-out infinite;
+}
+
+@keyframes shake {
+  25% { transform: translateX(-0.22rem); }
+  75% { transform: translateX(0.22rem); }
+}

@@ -86,10 +86,6 @@ export interface Design {
   html: string;
   css: ColorwayCss;
   colors: Colors;
-  /**
-   * 着想元。コピー元ではない。無ければ null。
-   */
-  source_url?: string | null;
   created_at: string;
   updated_at: string;
 }

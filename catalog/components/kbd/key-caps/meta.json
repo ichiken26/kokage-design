@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "キーキャップ",
+    "en": "Key Caps"
+  },
+  "description": {
+    "ja": "ショートカットを示す kbd の並び",
+    "en": "A row of kbd keys for shortcuts"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "kbd",
+  "tags": [
+    "keyboard",
+    "shortcut"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

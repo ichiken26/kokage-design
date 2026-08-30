@@ -21,7 +21,7 @@ Tool 内に SQL も sanitize 詳細も書かない。
 
 入力: `search-query.schema.json`
 出力: `{ items: McpDesignSummary[], total }`
-HTML/CSS を含めない。
+HTML/CSS を含めない。各 item に公開詳細の `url`（例: `http://localhost:3000/ja/arrow-pair`）。
 
 description に書くこと:
 
@@ -31,7 +31,7 @@ description に書くこと:
 ### `get_design`
 
 入力: `{ id }`
-出力: `mcp-design.schema.json`（`HTML_example`, `CSS_example`）
+出力: `mcp-design.schema.json`（`HTML_example`, `CSS_example`, `url`）
 
 存在しなければ `tools/call` の result を `{ isError: true, content: [{ type: "text", text: "not found" }] }` にする。
 JSON-RPC の `error` オブジェクト（プロトコルエラー）にはしない。HTTP 404 / ErrorBody にはしない。

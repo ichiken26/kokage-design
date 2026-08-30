@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "インポスター",
+    "en": "Imposter Card"
+  },
+  "description": {
+    "ja": "親の中央に乗る短いカード",
+    "en": "A short card that sits in the middle of its parent"
+  },
+  "genres": [
+    "simple"
+  ],
+  "category": "imposter",
+  "tags": [
+    "center",
+    "layout"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

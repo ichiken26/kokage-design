@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "対の入力",
+    "en": "Paired Fields"
+  },
+  "description": {
+    "ja": "名前を二つ並べる fieldset",
+    "en": "A fieldset that pairs two name fields"
+  },
+  "genres": [
+    "simple"
+  ],
+  "category": "form",
+  "tags": [
+    "fieldset",
+    "label"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

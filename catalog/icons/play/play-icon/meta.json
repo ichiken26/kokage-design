@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "再生アイコン",
+    "en": "Play Icon"
+  },
+  "description": {
+    "ja": "三角形だけの再生印",
+    "en": "A play mark from one triangle"
+  },
+  "genres": [
+    "simple"
+  ],
+  "category": "play",
+  "tags": [
+    "svg",
+    "media"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

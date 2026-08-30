@@ -1,0 +1,14 @@
+section {
+  display: grid;
+  gap: 0.28rem;
+  color: var(--ink);
+  font-family: ui-monospace, monospace;
+}
+
+h1, p { margin: 0; }
+h1 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+p { color: var(--muted); font-size: 0.78rem; }

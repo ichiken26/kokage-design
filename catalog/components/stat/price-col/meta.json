@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "価格列",
+    "en": "Price Column"
+  },
+  "description": {
+    "ja": "価格と単位を縦に積む",
+    "en": "A price stacked over its unit"
+  },
+  "genres": [
+    "simple",
+    "editorial"
+  ],
+  "category": "stat",
+  "tags": [
+    "price",
+    "modern"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

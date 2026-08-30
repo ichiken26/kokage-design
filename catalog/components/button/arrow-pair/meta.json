@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "矢印付き",
+    "en": "Arrow Pair"
+  },
+  "description": {
+    "ja": "文字のあとに矢印を付ける",
+    "en": "A label with an arrow after the text"
+  },
+  "genres": [
+    "simple"
+  ],
+  "category": "button",
+  "tags": [
+    "modern",
+    "arrow"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

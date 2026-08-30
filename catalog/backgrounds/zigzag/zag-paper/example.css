@@ -1,0 +1,16 @@
+section {
+  display: grid;
+  place-items: center;
+  min-width: min(100%, 18rem);
+  min-height: 10rem;
+  border-radius: 1.1rem;
+  background-color: var(--paper);
+  background-image: repeating-linear-gradient(
+    135deg,
+    var(--chip) 0 8px,
+    var(--paper) 8px 16px
+  );
+  color: var(--ink);
+}
+
+h1 { margin: 0; font-size: 1.2rem; }

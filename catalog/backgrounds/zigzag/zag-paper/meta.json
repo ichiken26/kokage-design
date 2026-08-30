@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "ジグザグ紙",
+    "en": "Zag Paper"
+  },
+  "description": {
+    "ja": "斜めの帯を重ねた紙",
+    "en": "Paper with stacked diagonal bands"
+  },
+  "genres": [
+    "soft",
+    "dense"
+  ],
+  "category": "zigzag",
+  "tags": [
+    "pattern",
+    "band"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

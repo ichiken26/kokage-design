@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "プラス格子",
+    "en": "Plus Lattice"
+  },
+  "description": {
+    "ja": "交差する線で作る薄い格子",
+    "en": "A light lattice from crossing lines"
+  },
+  "genres": [
+    "simple",
+    "soft"
+  ],
+  "category": "plus",
+  "tags": [
+    "pattern",
+    "grid"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

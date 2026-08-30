@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "統計タイル",
+    "en": "Stat Tile"
+  },
+  "description": {
+    "ja": "大きな数字と短いラベルだけのタイル",
+    "en": "A tile with one large number and a short label"
+  },
+  "genres": [
+    "editorial",
+    "simple"
+  ],
+  "category": "stat",
+  "tags": [
+    "number",
+    "metric"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

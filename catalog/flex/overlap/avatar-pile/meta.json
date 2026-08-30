@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "アバターの重なり",
+    "en": "Avatar Pile"
+  },
+  "description": {
+    "ja": "顔を少し重ねて人数を示す",
+    "en": "Overlapping initials that hint at a group"
+  },
+  "genres": [
+    "soft",
+    "simple"
+  ],
+  "category": "avatar",
+  "tags": [
+    "flex",
+    "overlap"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

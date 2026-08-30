@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "ブルータル進捗",
+    "en": "Brutal Progress"
+  },
+  "description": {
+    "ja": "太い枠と大文字",
+    "en": "Thick rules and uppercase"
+  },
+  "genres": [
+    "brutalist"
+  ],
+  "category": "progress",
+  "tags": [
+    "stamp",
+    "progress"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

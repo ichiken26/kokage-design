@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "編集ページ送り",
+    "en": "Editorial Pagination"
+  },
+  "description": {
+    "ja": "本文幅と見出しの対",
+    "en": "Measure against a heading"
+  },
+  "genres": [
+    "editorial"
+  ],
+  "category": "pagination",
+  "tags": [
+    "prose",
+    "pagination"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

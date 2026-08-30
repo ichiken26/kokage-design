@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "ソフトバッジ",
+    "en": "Soft Badge"
+  },
+  "description": {
+    "ja": "大きな角丸と淡い面",
+    "en": "Large radii and a pale plane"
+  },
+  "genres": [
+    "soft"
+  ],
+  "category": "badge",
+  "tags": [
+    "pill",
+    "badge"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

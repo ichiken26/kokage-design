@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "タイルモザイク",
+    "en": "Tile Mosaic"
+  },
+  "description": {
+    "ja": "大小を混ぜたタイルの配置",
+    "en": "Mixed-size tiles on a dense grid"
+  },
+  "genres": [
+    "dense",
+    "simple"
+  ],
+  "category": "mosaic",
+  "tags": [
+    "grid",
+    "tiles"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

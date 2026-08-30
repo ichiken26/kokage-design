@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "チェック紙",
+    "en": "Check Paper"
+  },
+  "description": {
+    "ja": "二色の格子を重ねた紙",
+    "en": "Paper with a two-tone checker"
+  },
+  "genres": [
+    "simple",
+    "soft"
+  ],
+  "category": "checker",
+  "tags": [
+    "pattern",
+    "paper"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

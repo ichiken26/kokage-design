@@ -22,3 +22,4 @@ header, nav, article, footer {
 
 header, footer { background: var(--chip); }
 nav { background: var(--ink); color: var(--on-accent); }
+nav a { color: inherit; }

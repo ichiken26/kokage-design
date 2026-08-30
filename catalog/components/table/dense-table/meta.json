@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "高密度表",
+    "en": "Dense Table"
+  },
+  "description": {
+    "ja": "狭い隙間と等幅",
+    "en": "Tight gaps and mono type"
+  },
+  "genres": [
+    "dense"
+  ],
+  "category": "table",
+  "tags": [
+    "compact",
+    "table"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "ツール帯",
+    "en": "Tool Strip"
+  },
+  "description": {
+    "ja": "操作ボタンを横に詰める帯",
+    "en": "A compact horizontal strip of actions"
+  },
+  "genres": [
+    "dense",
+    "simple"
+  ],
+  "category": "toolbar",
+  "tags": [
+    "flex",
+    "button"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

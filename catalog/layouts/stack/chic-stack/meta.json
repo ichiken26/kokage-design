@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "シックスタック",
+    "en": "Chic Stack"
+  },
+  "description": {
+    "ja": "セリフと細い線の完成例",
+    "en": "Serif type and a thin rule"
+  },
+  "genres": [
+    "chic"
+  ],
+  "category": "stack",
+  "tags": [
+    "silk",
+    "stack"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

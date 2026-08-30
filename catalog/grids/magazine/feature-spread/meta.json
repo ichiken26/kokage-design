@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "特集スプレッド",
+    "en": "Feature Spread"
+  },
+  "description": {
+    "ja": "見出しを大きく、脇に短い欄を置く",
+    "en": "A large title with a side column of notes"
+  },
+  "genres": [
+    "editorial",
+    "chic"
+  ],
+  "category": "magazine",
+  "tags": [
+    "grid",
+    "editorial"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

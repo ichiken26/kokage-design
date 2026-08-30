@@ -1,0 +1,12 @@
+aside {
+  padding: 0.65rem 0.85rem;
+  border-block: 1px solid var(--line);
+  background: var(--chip);
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+p { margin: 0; }

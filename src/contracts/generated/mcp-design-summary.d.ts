@@ -74,6 +74,10 @@ export interface McpDesignSummary {
   category: string;
   tags: Tags;
   favorite: boolean;
+  /**
+   * 公開詳細ページ。例: http://localhost:3000/ja/arrow-pair
+   */
+  url: string;
 }
 export interface LocalizedName {
   ja: string;

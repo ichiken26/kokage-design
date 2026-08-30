@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "半券",
+    "en": "Ticket Stub"
+  },
+  "description": {
+    "ja": "切り取り線のある短い券",
+    "en": "A short stub with a tear rule"
+  },
+  "genres": [
+    "editorial",
+    "dense"
+  ],
+  "category": "card",
+  "tags": [
+    "ticket",
+    "rule"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

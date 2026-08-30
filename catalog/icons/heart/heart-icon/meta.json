@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "ハートアイコン",
+    "en": "Heart Icon"
+  },
+  "description": {
+    "ja": "二つの弧から成るハート",
+    "en": "A heart from two arcs"
+  },
+  "genres": [
+    "simple",
+    "soft"
+  ],
+  "category": "heart",
+  "tags": [
+    "svg",
+    "mark"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

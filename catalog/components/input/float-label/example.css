@@ -1,0 +1,29 @@
+label {
+  position: relative;
+  display: block;
+  color: var(--ink);
+}
+
+input {
+  width: 14rem;
+  padding: 1.1rem 0.7rem 0.4rem;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+
+span {
+  position: absolute;
+  left: 0.7rem;
+  top: 0.85rem;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+input:focus + span,
+input:not(:placeholder-shown) + span {
+  top: 0.15rem;
+  font-size: 0.72rem;
+}

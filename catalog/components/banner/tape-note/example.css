@@ -1,0 +1,21 @@
+aside {
+  position: relative;
+  width: min(100%, 14rem);
+  margin-top: 0.7rem;
+  padding: 0.9rem 0.85rem 0.7rem;
+  background: var(--chip);
+  color: var(--ink);
+  font-family: Palatino, Georgia, serif;
+}
+
+aside::before {
+  content: "";
+  position: absolute;
+  top: -0.45rem;
+  left: 1rem;
+  width: 2.4rem;
+  height: 0.7rem;
+  background: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+p { margin: 0; }

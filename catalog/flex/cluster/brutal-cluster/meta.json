@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "ブルータルクラスター",
+    "en": "Brutal Cluster"
+  },
+  "description": {
+    "ja": "太い枠と大文字",
+    "en": "Thick rules and uppercase"
+  },
+  "genres": [
+    "brutalist"
+  ],
+  "category": "cluster",
+  "tags": [
+    "stamp",
+    "cluster"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

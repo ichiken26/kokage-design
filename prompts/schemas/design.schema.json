@@ -64,11 +64,6 @@
     "colors": {
       "$ref": "#/$defs/Colors"
     },
-    "source_url": {
-      "type": ["string", "null"],
-      "maxLength": 500,
-      "description": "着想元。コピー元ではない。無ければ null。"
-    },
     "created_at": {
       "type": "string",
       "format": "date-time"

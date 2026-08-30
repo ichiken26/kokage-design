@@ -44,6 +44,16 @@ export const componentFamilyOrder = [
   'quote',
   'progress',
   'avatar',
+  'kbd',
+  'skeleton',
+  'stat',
+  'rating',
+  'code',
+  'empty',
+  'timeline',
+  'fieldset',
+  'banner',
+  'byline',
 ] as const
 
 export type ComponentFamily = (typeof componentFamilyOrder)[number]
@@ -88,6 +98,16 @@ const familyLabels: Record<ComponentFamily, { ja: string; en: string }> = {
   quote: { ja: '引用', en: 'Quotes' },
   progress: { ja: 'プログレス', en: 'Progress' },
   avatar: { ja: 'アバター', en: 'Avatars' },
+  kbd: { ja: 'キー', en: 'Keys' },
+  skeleton: { ja: 'スケルトン', en: 'Skeletons' },
+  stat: { ja: '統計', en: 'Stats' },
+  rating: { ja: '評価', en: 'Ratings' },
+  code: { ja: 'コード', en: 'Code' },
+  empty: { ja: '空状態', en: 'Empty states' },
+  timeline: { ja: '手順', en: 'Timelines' },
+  fieldset: { ja: 'フィールドセット', en: 'Fieldsets' },
+  banner: { ja: 'バナー', en: 'Banners' },
+  byline: { ja: 'バイライン', en: 'Bylines' },
 }
 
 export function isDesignTypeKind(value: string): value is DesignTypeKind {

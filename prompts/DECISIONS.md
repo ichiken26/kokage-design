@@ -48,7 +48,7 @@ HTML と CSS のセットを収録した辞書。
 - `/admin` 収録 CMS。`/admin/new` と `/admin/{id}`
 - トップ `/{lang}` は検索 + 全 `design_type` へのジャンプ + 種別ごとのプレビュー一覧。絞り込みは同じパスの query。詳細は `/{lang}/{id}` で右半分のパネル。左半分はグレーアウトし、そこをクリックするとパネルが右へ引っ込む。パスに `designs` を置かない
 - おすすめ（`favorite`）と分類メタ（genres / tags / category / design_type）はカードと詳細に出さない。検索の絞り込みには使ってよい
-- HTMLコピーは収録原文。詳細プレビューとCSSコピーは色彩フォルダをラジオで選ぶ。色彩の表示名とデフォルトは `<color>/example.json`。一覧カードは `is_default` の1件だけプレビュー。ページ背景は置かない
+- HTMLコピーは収録原文。Tailwindコピーは詳細で変換した貼り付け用文字列（単純宣言はclass、リスクのある規則はstyle）。詳細プレビューとCSSコピーは色彩フォルダをラジオで選ぶ。色彩の表示名とデフォルトは `<color>/example.json`。一覧カードは `is_default` の1件だけプレビュー。ページ背景は置かない
 - 器はセマンティックHTML + 生CSS。見た目は `CSS_REFERENCES.md` の思想（トークン、Every Layout、カード＋ライブプレビュー）を使う。収録CSSのコピーはしない
 - 収録の各セットは1つ以上の色彩フォルダを持つ。`<color>/example.json` が `is_default` と `color_name` を持つ。デフォルトはちょうど1つ。`<color>/example.css` が無ければ `tokens/palette/palette-tokens` の同名色を使う。器自体のテーマ切替はしない。色彩は部品の色だけで、背景ステージは作らない
 - 収録は `CSS_REFERENCES.md` の系統をオリジナルで置く。外部サイトのコピーはしない。全 `design_type` を揃える

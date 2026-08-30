@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "浮かぶカード",
+    "en": "Float Lift"
+  },
+  "description": {
+    "ja": "ゆっくり上下するカード",
+    "en": "A card that eases up and down"
+  },
+  "genres": [
+    "soft",
+    "simple"
+  ],
+  "category": "float",
+  "tags": [
+    "motion",
+    "card"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

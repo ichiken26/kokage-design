@@ -1,0 +1,12 @@
+aside {
+  max-width: 18rem;
+  padding: 1.35rem 1.45rem;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--chip);
+  color: var(--ink);
+  font-family: Palatino, Georgia, serif;
+  font-size: 0.95rem;
+}
+
+p { margin: 0; }

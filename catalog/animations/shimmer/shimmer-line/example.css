@@ -1,8 +1,14 @@
-p { margin: 0 0 0.7rem; font-weight: 700; }
+p {
+  margin: 0;
+  font-weight: 700;
+}
 
-.line {
+p::after {
+  content: "";
+  display: block;
   width: min(100%, 16rem);
   height: 0.7rem;
+  margin-top: 0.7rem;
   border-radius: 999px;
   background: linear-gradient(90deg, var(--line) 0%, var(--paper) 45%, var(--line) 90%);
   background-size: 200% 100%;

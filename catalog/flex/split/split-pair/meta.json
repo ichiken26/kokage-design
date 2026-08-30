@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "左右分け",
+    "en": "Split Pair"
+  },
+  "description": {
+    "ja": "両端に置くだけの一行",
+    "en": "One row that pins items to each end"
+  },
+  "genres": [
+    "simple"
+  ],
+  "category": "split",
+  "tags": [
+    "flex",
+    "space"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

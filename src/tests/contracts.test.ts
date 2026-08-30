@@ -43,7 +43,6 @@ const design: Design = {
     },
     { id: 'dark', is_default: false, color_name: { ja: 'ダーク', en: 'Dark' } },
   ],
-  source_url: null,
   created_at: '2026-08-21T00:00:00Z',
   updated_at: '2026-08-21T00:00:00Z',
 }
@@ -55,7 +54,6 @@ const catalogEntry = {
   category: design.category,
   tags: design.tags,
   favorite: design.favorite,
-  source_url: design.source_url,
   created_at: design.created_at,
   updated_at: design.updated_at,
 }
@@ -155,6 +153,7 @@ describe('MCP mappings', () => {
     const mapped = toMcpDesign(design)
 
     expect(validateMcpDesign(mapped)).toBe(true)
+    expect(mapped.url).toBe('https://example.test/ja/ghost-button')
     expect(mapped.HTML_example).toBe(design.html)
     expect(mapped.CSS_example).toBe(design.css)
     expect(mapped.colors).toBe(design.colors)
@@ -168,6 +167,7 @@ describe('MCP mappings', () => {
   it('creates code-free summaries', () => {
     const summary = toDesignSummary(design)
 
+    expect(summary.url).toBe('https://example.test/ja/ghost-button')
     expect(validateMcpDesignSummary(summary)).toBe(true)
     expect(summary).not.toHaveProperty('html')
     expect(summary).not.toHaveProperty('css')

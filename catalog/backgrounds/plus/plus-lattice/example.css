@@ -1,0 +1,23 @@
+section {
+  display: grid;
+  place-items: center;
+  min-width: min(100%, 18rem);
+  min-height: 10rem;
+  border-radius: 1.1rem;
+  background-color: var(--paper);
+  background-image:
+    repeating-linear-gradient(
+      transparent 0 9px,
+      var(--line) 9px 10px,
+      transparent 10px 20px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 9px,
+      var(--line) 9px 10px,
+      transparent 10px 20px
+    );
+  color: var(--ink);
+}
+
+h1 { margin: 0; font-size: 1.2rem; }

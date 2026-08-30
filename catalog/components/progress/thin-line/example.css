@@ -1,0 +1,16 @@
+label {
+  display: grid;
+  gap: 0.3rem;
+  color: var(--ink);
+  font-size: 0.85rem;
+}
+
+progress {
+  width: 12rem;
+  height: 2px;
+  border: 0;
+  background: var(--line);
+}
+
+progress::-webkit-progress-bar { background: var(--line); }
+progress::-webkit-progress-value { background: var(--ink); }

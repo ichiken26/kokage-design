@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "ダッシュ枠",
+    "en": "Dash Slots"
+  },
+  "description": {
+    "ja": "見出しと二つの枠を置く短い盤",
+    "en": "A short board with a title and two slots"
+  },
+  "genres": [
+    "dense",
+    "simple"
+  ],
+  "category": "dashboard",
+  "tags": [
+    "grid",
+    "panel"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

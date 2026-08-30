@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "細い線",
+    "en": "Thin Line"
+  },
+  "description": {
+    "ja": "高さを抑えた進捗線",
+    "en": "A progress bar kept as a thin line"
+  },
+  "genres": [
+    "chic",
+    "simple"
+  ],
+  "category": "progress",
+  "tags": [
+    "line",
+    "meter"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

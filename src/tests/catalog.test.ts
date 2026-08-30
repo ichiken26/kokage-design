@@ -17,7 +17,6 @@ const metadata = {
   category: 'button',
   tags: ['test'],
   favorite: false,
-  source_url: null,
   created_at: '2026-08-21T00:00:00Z',
   updated_at: '2026-08-21T00:00:00Z',
 }
@@ -137,7 +136,9 @@ describe('application searches', () => {
     expect(searchDesigns({ q: 'ghost' }).items[0]?.id).toBe('ghost-button')
     expect(searchDesigns({ q: '低彩度' }).items[0]?.id).toBe('ghost-button')
     expect(searchDesigns({ q: 'Low-chroma' }).items[0]?.id).toBe('ghost-button')
-    expect(searchDesigns({ genre: 'soft' }).items[0]?.id).toBe('native-details')
+    expect(
+      searchDesigns({ genre: 'soft', limit: 50 }).items.map((item) => item.id),
+    ).toContain('native-details')
     expect(searchDesigns({ category: 'overlay' }).items[0]?.id).toBe(
       'open-dialog',
     )

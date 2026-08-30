@@ -1,0 +1,20 @@
+article {
+  display: grid;
+  gap: 0.45rem;
+  max-width: 16rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1, p { margin: 0; }
+h1 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+p { color: var(--muted); font-size: 0.9rem; }

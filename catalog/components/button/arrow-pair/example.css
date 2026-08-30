@@ -1,0 +1,16 @@
+button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.2rem 0.5rem 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+}
+
+button::after {
+  content: "→";
+  color: var(--accent);
+}

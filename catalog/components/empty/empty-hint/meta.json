@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "空のヒント",
+    "en": "Empty Hint"
+  },
+  "description": {
+    "ja": "結果が無いときの短い案内",
+    "en": "A short empty-state prompt"
+  },
+  "genres": [
+    "soft",
+    "simple"
+  ],
+  "category": "empty",
+  "tags": [
+    "blank",
+    "copy"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

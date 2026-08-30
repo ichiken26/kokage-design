@@ -1,0 +1,19 @@
+ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+  width: min(100%, 12rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: grid;
+  place-items: center;
+  min-height: 3.4rem;
+  border-radius: 0.7rem;
+  background: var(--chip);
+  color: var(--ink);
+  font-weight: 800;
+}

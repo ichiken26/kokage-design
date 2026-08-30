@@ -1,0 +1,18 @@
+p {
+  max-width: 16rem;
+  margin: 0;
+  overflow: hidden;
+  color: var(--ink);
+  font-weight: 750;
+}
+
+span {
+  display: inline-block;
+  padding-inline-end: 2rem;
+  white-space: nowrap;
+  animation: drift 8s linear infinite;
+}
+
+@keyframes drift {
+  to { transform: translateX(-50%); }
+}

@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "ピルレール",
+    "en": "Pill Rail"
+  },
+  "description": {
+    "ja": "選択をピルで示す横ナビ",
+    "en": "A rail that marks the current item as a pill"
+  },
+  "genres": [
+    "soft",
+    "simple"
+  ],
+  "category": "nav",
+  "tags": [
+    "modern",
+    "pill"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

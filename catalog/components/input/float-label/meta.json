@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "浮くラベル",
+    "en": "Float Label"
+  },
+  "description": {
+    "ja": "入力に乗せるラベル。JSなし",
+    "en": "A label that rides the field, without script"
+  },
+  "genres": [
+    "simple",
+    "soft"
+  ],
+  "category": "input",
+  "tags": [
+    "modern",
+    "label"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

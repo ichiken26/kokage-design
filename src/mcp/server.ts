@@ -59,9 +59,9 @@ function buildMcpServer(origin: string): McpServer {
     },
     (input) => {
       if (!validateSearchQuery(input)) throw new Error('Invalid search query')
-      const result = searchDesigns(input)
+      const result = searchDesigns(input, origin)
       const output = {
-        items: result.items.map((item) => ({
+        items: result.items.map(({ url: _url, ...item }) => ({
           ...item,
           detail_url: publicCatalogUrl(origin, input, item.id),
         })),
@@ -76,7 +76,7 @@ function buildMcpServer(origin: string): McpServer {
     'get_design',
     {
       description:
-        'Return one complete design with HTML_example and CSS_example. Inspect the single design_type key to distinguish components from layouts and other kinds.',
+        'Return one complete design with HTML_example, CSS_example, and url for the public detail page (/{lang}/{id}, Japanese). Inspect the single design_type key to distinguish components from layouts and other kinds.',
       inputSchema: fromJsonSchema(mcpSchemas.getDesignInput),
       outputSchema: fromJsonSchema(mcpSchemas.mcpDesign),
     },
@@ -89,7 +89,7 @@ function buildMcpServer(origin: string): McpServer {
           content: [{ type: 'text', text: 'not found' }],
         }
       }
-      const output = toMcpDesign(design)
+      const output = toMcpDesign(design, origin)
       return { content: jsonContent(output), structuredContent: output }
     },
   )
@@ -124,11 +124,9 @@ export function handleMcpRequest(request: Request): Promise<Response> {
     hostHeaderValidationResponse(request, allowed) ??
     originValidationResponse(request, allowed)
   if (rejected) return Promise.resolve(rejected)
-
   const origin = new URL(request.url).origin
-  const handler = createMcpHandler(() => buildMcpServer(origin), {
+  return createMcpHandler(() => buildMcpServer(origin), {
     legacy: 'stateless',
     responseMode: 'json',
-  })
-  return handler.fetch(request)
+  }).fetch(request)
 }

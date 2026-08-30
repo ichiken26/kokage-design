@@ -1,0 +1,16 @@
+label {
+  display: grid;
+  gap: 0.3rem;
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+  font-size: 0.92rem;
+}
+
+input {
+  padding: 0.55rem 1.05rem;
+  border: 1px solid var(--line);
+  border-radius: 0.45rem;
+  background: var(--chip);
+  color: inherit;
+  font: inherit;
+}

@@ -1,0 +1,15 @@
+article {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  max-width: 36ch;
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+}
+
+h1, p { margin: 0; }
+h1 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}

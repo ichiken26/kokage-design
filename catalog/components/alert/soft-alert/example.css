@@ -1,0 +1,12 @@
+aside {
+  max-width: 18rem;
+  padding: 1.15rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+  background: var(--chip);
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+  font-size: 0.95rem;
+}
+
+p { margin: 0; }

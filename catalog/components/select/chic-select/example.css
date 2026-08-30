@@ -1,0 +1,16 @@
+label {
+  display: grid;
+  gap: 0.3rem;
+  color: var(--ink);
+  font-family: Palatino, Georgia, serif;
+  font-size: 0.95rem;
+}
+
+select {
+  padding: 0.65rem 1.3rem;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--paper);
+  color: inherit;
+  font: inherit;
+}

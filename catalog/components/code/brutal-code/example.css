@@ -1,0 +1,14 @@
+pre {
+  margin: 0;
+  padding: 1rem;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--chip);
+  color: var(--ink);
+}
+
+code {
+  font-family: ui-monospace, monospace;
+  font-size: 0.9rem;
+}

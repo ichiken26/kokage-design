@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "バウンス印",
+    "en": "Bounce Mark"
+  },
+  "description": {
+    "ja": "点が弾む待ち状態",
+    "en": "A waiting mark that bounces in place"
+  },
+  "genres": [
+    "soft",
+    "simple"
+  ],
+  "category": "bounce",
+  "tags": [
+    "motion",
+    "loader"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

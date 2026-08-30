@@ -1,0 +1,25 @@
+ol {
+  margin: 0;
+  padding: 0;
+  color: var(--ink);
+  font-family: Palatino, Georgia, serif;
+  list-style: none;
+  counter-reset: step;
+}
+
+li {
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  gap: 0.6rem;
+  align-items: baseline;
+  padding-block: 0.45rem;
+  border-top: 1px solid var(--line);
+  counter-increment: step;
+}
+
+li::before {
+  content: counter(step);
+  color: var(--accent);
+  font-size: 1.3rem;
+  font-weight: 700;
+}

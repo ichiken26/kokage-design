@@ -1,0 +1,9 @@
+aside {
+  padding: 0.7rem 0.9rem;
+  border-left: 4px solid var(--accent);
+  background: var(--chip);
+  color: var(--ink);
+}
+
+p { margin: 0; }
+strong { font-weight: 800; }

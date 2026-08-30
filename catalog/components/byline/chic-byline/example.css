@@ -1,0 +1,14 @@
+header {
+  display: grid;
+  gap: 0.25rem;
+  color: var(--ink);
+  font-family: Palatino, Georgia, serif;
+}
+
+h1, p { margin: 0; }
+h1 {
+  font-size: 1.45rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+p { color: var(--muted); font-size: 0.85rem; }

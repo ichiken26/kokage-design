@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "シックカード格子",
+    "en": "Chic Card Grid"
+  },
+  "description": {
+    "ja": "セリフと細い線の完成例",
+    "en": "Serif type and a thin rule"
+  },
+  "genres": [
+    "chic"
+  ],
+  "category": "cards",
+  "tags": [
+    "silk",
+    "cards"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

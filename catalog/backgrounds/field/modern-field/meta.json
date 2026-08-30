@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "モダン場",
+    "en": "Modern Field"
+  },
+  "description": {
+    "ja": "赤と白黒の短い面",
+    "en": "Red on a short white plane"
+  },
+  "genres": [
+    "simple"
+  ],
+  "category": "field",
+  "tags": [
+    "modern",
+    "field"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

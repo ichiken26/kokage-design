@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "モーション尺度",
+    "en": "Motion Scale"
+  },
+  "description": {
+    "ja": "速い動きと遅い動きの対",
+    "en": "A pair that shows fast and slow motion"
+  },
+  "genres": [
+    "simple"
+  ],
+  "category": "motion",
+  "tags": [
+    "token",
+    "duration"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

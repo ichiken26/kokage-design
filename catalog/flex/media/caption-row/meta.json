@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "キャプション行",
+    "en": "Caption Row"
+  },
+  "description": {
+    "ja": "印と説明を横に置く",
+    "en": "A mark beside a short caption"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "media",
+  "tags": [
+    "flex",
+    "caption"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

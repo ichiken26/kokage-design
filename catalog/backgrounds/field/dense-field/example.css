@@ -1,0 +1,24 @@
+section {
+  display: grid;
+  place-items: center;
+  min-width: min(100%, 18rem);
+  min-height: 10rem;
+  border-radius: 1.1rem;
+  background-color: var(--paper);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--chip) 0 10px,
+    transparent 10px 20px
+  );
+  color: var(--ink);
+  font-family: ui-monospace, monospace;
+}
+
+h1 {
+  margin: 0;
+  padding: 0.3rem 0.6rem;
+  background: var(--paper);
+  font-size: 1.15rem;
+  letter-spacing: 0;
+  text-transform: none;
+}

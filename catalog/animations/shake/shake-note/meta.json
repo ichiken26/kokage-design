@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "シェイク注記",
+    "en": "Shake Note"
+  },
+  "description": {
+    "ja": "短い揺れで注意を示す",
+    "en": "A short shake that flags attention"
+  },
+  "genres": [
+    "dense",
+    "simple"
+  ],
+  "category": "shake",
+  "tags": [
+    "motion",
+    "alert"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

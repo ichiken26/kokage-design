@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "入力アドオン",
+    "en": "Field Addon"
+  },
+  "description": {
+    "ja": "入力と送信を一つの帯に付ける",
+    "en": "An input and submit sharing one band"
+  },
+  "genres": [
+    "simple",
+    "dense"
+  ],
+  "category": "input",
+  "tags": [
+    "flex",
+    "form"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

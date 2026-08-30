@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "マーキー行",
+    "en": "Marquee Line"
+  },
+  "description": {
+    "ja": "一行が横へ繰り返し流れる",
+    "en": "A single line that loops sideways"
+  },
+  "genres": [
+    "dense",
+    "simple"
+  ],
+  "category": "marquee",
+  "tags": [
+    "motion",
+    "text"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

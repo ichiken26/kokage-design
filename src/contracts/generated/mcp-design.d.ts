@@ -88,12 +88,15 @@ export interface McpDesign {
   tags: Tags;
   favorite: boolean;
   /**
+   * 公開詳細ページ。例: http://localhost:3000/ja/arrow-pair
+   */
+  url: string;
+  /**
    * 収録HTMLの原文。sanitizeしない。
    */
   HTML_example: string;
   CSS_example: ColorwayCss;
   colors: Colors;
-  source_url?: string | null;
 }
 export interface LocalizedName {
   ja: string;

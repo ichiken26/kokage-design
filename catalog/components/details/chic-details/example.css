@@ -1,0 +1,16 @@
+details {
+  max-width: 16rem;
+  color: var(--ink);
+  font-family: Palatino, Georgia, serif;
+  font-size: 0.95rem;
+}
+
+summary {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--line);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: none;
+}
+
+p { margin: 0.5rem 0 0; color: var(--muted); }

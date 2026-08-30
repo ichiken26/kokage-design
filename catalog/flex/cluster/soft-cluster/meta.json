@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "ソフトクラスター",
+    "en": "Soft Cluster"
+  },
+  "description": {
+    "ja": "大きな角丸と淡い面",
+    "en": "Large radii and a pale plane"
+  },
+  "genres": [
+    "soft"
+  ],
+  "category": "cluster",
+  "tags": [
+    "pill",
+    "cluster"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

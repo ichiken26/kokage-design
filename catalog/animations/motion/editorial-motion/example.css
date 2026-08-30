@@ -1,0 +1,19 @@
+p {
+  width: max-content;
+  margin: 0;
+  padding: 0.2rem 0;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--chip);
+  color: var(--ink);
+  font-family: Palatino, Georgia, serif;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  animation: kit-move 1.8s ease-in-out infinite;
+}
+
+@keyframes kit-move {
+  50% { transform: translateY(-0.28rem); opacity: 0.7; }
+}

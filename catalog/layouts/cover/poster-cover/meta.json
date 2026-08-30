@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "ポスターカバー",
+    "en": "Poster Cover"
+  },
+  "description": {
+    "ja": "中央に短い宣言を置く",
+    "en": "A short claim placed in leftover space"
+  },
+  "genres": [
+    "brutalist",
+    "editorial"
+  ],
+  "category": "cover",
+  "tags": [
+    "poster",
+    "type"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

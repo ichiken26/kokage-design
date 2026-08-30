@@ -60,8 +60,7 @@ UIライブラリ、CSSフレームワーク、大規模状態管理は追加し
     { "id": "warm", "is_default": true, "color_name": { "ja": "暖色", "en": "Warm" } },
     { "id": "mono", "is_default": false, "color_name": { "ja": "モノクロ", "en": "Mono" } },
     { "id": "dark", "is_default": false, "color_name": { "ja": "ダーク", "en": "Dark" } }
-  ],
-  "source_url": null
+  ]
 }
 ```
 

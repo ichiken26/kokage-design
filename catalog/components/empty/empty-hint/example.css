@@ -1,0 +1,21 @@
+section {
+  display: grid;
+  justify-items: start;
+  gap: 0.45rem;
+  max-width: 18rem;
+  color: var(--ink);
+}
+
+h1, p { margin: 0; }
+h1 { font-size: 1.15rem; }
+p { color: var(--muted); }
+
+button {
+  margin-top: 0.35rem;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}

@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "編集セレクト",
+    "en": "Editorial Select"
+  },
+  "description": {
+    "ja": "本文幅と見出しの対",
+    "en": "Measure against a heading"
+  },
+  "genres": [
+    "editorial"
+  ],
+  "category": "select",
+  "tags": [
+    "prose",
+    "select"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

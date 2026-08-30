@@ -1,0 +1,36 @@
+label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+input {
+  appearance: none;
+  width: 2.4rem;
+  height: 1.3rem;
+  margin: 0;
+  border-radius: 999px;
+  background: var(--line);
+}
+
+input::before {
+  content: "";
+  display: block;
+  width: 1rem;
+  height: 1rem;
+  margin: 0.15rem;
+  border-radius: 50%;
+  background: var(--paper);
+}
+
+input:checked {
+  background: var(--accent);
+}
+
+input:checked::before {
+  transform: translateX(1.05rem);
+}

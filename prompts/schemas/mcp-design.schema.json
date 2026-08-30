@@ -14,6 +14,7 @@
     "category",
     "tags",
     "favorite",
+    "url",
     "HTML_example",
     "CSS_example",
     "colors"
@@ -37,6 +38,11 @@
     "favorite": {
       "type": "boolean"
     },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "description": "公開詳細ページ。例: http://localhost:3000/ja/arrow-pair"
+    },
     "HTML_example": {
       "type": "string",
       "description": "収録HTMLの原文。sanitizeしない。"
@@ -47,9 +53,6 @@
     },
     "colors": {
       "$ref": "./design.schema.json#/$defs/Colors"
-    },
-    "source_url": {
-      "type": ["string", "null"]
     }
   }
 }

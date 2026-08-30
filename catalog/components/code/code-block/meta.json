@@ -1,0 +1,22 @@
+{
+  "name": {
+    "ja": "コードブロック",
+    "en": "Code Block"
+  },
+  "description": {
+    "ja": "短い CSS 断片を示す pre と code",
+    "en": "A pre/code pair for a short CSS snippet"
+  },
+  "genres": [
+    "brutalist",
+    "simple"
+  ],
+  "category": "code",
+  "tags": [
+    "pre",
+    "mono"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

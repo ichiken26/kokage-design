@@ -1,0 +1,39 @@
+fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 1.35rem 1.45rem;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Palatino, Georgia, serif;
+}
+
+legend { font-weight: 500; }
+
+input { position: absolute; opacity: 0; }
+
+label {
+  padding: 0.3rem 0.65rem;
+  border-radius: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+input:checked + label {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+p {
+  flex: 1 0 100%;
+  display: none;
+  margin: 0.4rem 0 0;
+}
+
+input:nth-of-type(1):checked ~ .a,
+input:nth-of-type(2):checked ~ .b {
+  display: block;
+}

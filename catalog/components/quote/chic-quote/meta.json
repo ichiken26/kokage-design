@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "シック引用",
+    "en": "Chic Quote"
+  },
+  "description": {
+    "ja": "セリフと細い線の完成例",
+    "en": "Serif type and a thin rule"
+  },
+  "genres": [
+    "chic"
+  ],
+  "category": "quote",
+  "tags": [
+    "silk",
+    "quote"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

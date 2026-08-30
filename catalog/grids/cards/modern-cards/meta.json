@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "モダンカード格子",
+    "en": "Modern Card Grid"
+  },
+  "description": {
+    "ja": "赤と白黒の短い面",
+    "en": "Red on a short white plane"
+  },
+  "genres": [
+    "simple"
+  ],
+  "category": "cards",
+  "tags": [
+    "modern",
+    "cards"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T12:00:00Z",
+  "updated_at": "2026-08-29T12:00:00Z"
+}

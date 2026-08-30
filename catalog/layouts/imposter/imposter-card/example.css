@@ -1,0 +1,21 @@
+article {
+  position: relative;
+  min-height: 8.5rem;
+  border: 1px dashed var(--line);
+  border-radius: 1rem;
+  background: var(--chip);
+}
+
+p {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: 0;
+  padding: 0.7rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 700;
+  transform: translate(-50%, -50%);
+}

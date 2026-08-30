@@ -1,0 +1,21 @@
+{
+  "name": {
+    "ja": "パッド箱",
+    "en": "Padded Box"
+  },
+  "description": {
+    "ja": "余白と境界だけで箱にする。Every Layout の box の考え方",
+    "en": "Padding and a border make the box, in the Every Layout spirit"
+  },
+  "genres": [
+    "simple"
+  ],
+  "category": "box",
+  "tags": [
+    "padding",
+    "layout"
+  ],
+  "favorite": false,
+  "created_at": "2026-08-29T00:00:00Z",
+  "updated_at": "2026-08-29T00:00:00Z"
+}

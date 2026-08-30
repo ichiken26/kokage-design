@@ -1,0 +1,21 @@
+ul {
+  display: flex;
+  gap: 0.55rem;
+  max-width: 16rem;
+  margin: 0;
+  padding: 0.2rem;
+  overflow-x: auto;
+  list-style: none;
+}
+
+li {
+  flex: 0 0 5.5rem;
+  display: grid;
+  place-items: center;
+  min-height: 4.2rem;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 700;
+}

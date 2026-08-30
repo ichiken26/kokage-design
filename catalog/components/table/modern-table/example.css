@@ -1,0 +1,21 @@
+table {
+  border-collapse: collapse;
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+  font-size: 0.92rem;
+}
+
+caption {
+  caption-side: bottom;
+  padding-top: 0.4rem;
+  color: var(--muted);
+  text-align: left;
+}
+
+th, td {
+  padding: 0.35rem 0.7rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+tbody tr:nth-child(even) { background: var(--chip); }
