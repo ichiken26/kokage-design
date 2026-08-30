@@ -4,6 +4,7 @@ description: PRレビュー・差分レビュー・実装品質チェック時�
 ---
 
 # Code Review Rule
+@.claude/skills/review-gal-gate/SKILL.md
 
 目的: コードレビューの出力・探索トークン削減。
 対象: PRレビュー、差分レビュー、実装品質チェック。
