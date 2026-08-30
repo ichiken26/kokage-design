@@ -7,9 +7,13 @@ const localAdmin = import.meta.glob('./admin/register.tsx', {
   eager: true,
 }) as Record<string, { attachAdmin?: (tree: AnyRoute) => AnyRoute }>
 
+let cachedTree: AnyRoute | undefined
+
 function withLocalAdmin(tree: AnyRoute) {
+  if (cachedTree) return cachedTree
   const attach = Object.values(localAdmin)[0]?.attachAdmin
-  return attach ? attach(tree) : tree
+  cachedTree = attach ? attach(tree) : tree
+  return cachedTree
 }
 
 export function getRouter() {
