@@ -12,6 +12,21 @@
     "enabled": true,
   },
   "upload_source_maps": true,
+  "workers_dev": false,
+  "preview_urls": false,
+  "vars": {
+    "MCP_ALLOWED_HOSTS": "design.kokage-studio.com,kokage-studio.com",
+  },
+  "routes": [
+    {
+      "pattern": "design.kokage-studio.com",
+      "custom_domain": true,
+    },
+    {
+      "pattern": "kokage-studio.com/mcp*",
+      "zone_name": "kokage-studio.com",
+    },
+  ],
   /**
    * Smart Placement
    * https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement
@@ -29,7 +44,6 @@
    * Note: Use secrets to store sensitive data.
    * https://developers.cloudflare.com/workers/configuration/secrets/
    */
-  // "vars": {  "MY_VARIABLE": "production_value" }
   /**
    * Static Assets
    * https://developers.cloudflare.com/workers/static-assets/binding/
