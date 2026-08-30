@@ -1,4 +1,5 @@
 import { readdir, readFile } from 'node:fs/promises'
+import { fileURLToPath } from 'node:url'
 import type { Plugin } from 'vite'
 
 const publicId = 'virtual:catalog-css'
@@ -38,10 +39,12 @@ export function catalogRawPlugin(): Plugin {
       for (const relative of directories) {
         const entryUrl = new URL(`${relative}/`, catalogUrl)
         try {
+          const structureUrl = new URL('example.css', entryUrl)
           sources[`../../catalog/${relative}/example.css`] = await readFile(
-            new URL('example.css', entryUrl),
+            structureUrl,
             'utf8',
           )
+          this.addWatchFile(fileURLToPath(structureUrl))
         } catch {
           // Missing files fail later against the metadata anchor.
         }
@@ -49,11 +52,10 @@ export function catalogRawPlugin(): Plugin {
         for (const child of children) {
           if (!child.isDirectory()) continue
           try {
+            const colorCssUrl = new URL(`${child.name}/example.css`, entryUrl)
             sources[`../../catalog/${relative}/${child.name}/example.css`] =
-              await readFile(
-                new URL(`${child.name}/example.css`, entryUrl),
-                'utf8',
-              )
+              await readFile(colorCssUrl, 'utf8')
+            this.addWatchFile(fileURLToPath(colorCssUrl))
           } catch {
             // Missing files fail later against the metadata anchor.
           }
