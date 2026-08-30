@@ -5,7 +5,7 @@ import { useNavigate } from '@tanstack/react-router'
 import type { Design } from '../contracts/generated/design'
 import { defaultColorId } from '../domain/colorway'
 import { buildPreviewDocument } from '../domain/preview-document'
-import { CssCopyPanel } from './CssCopyPanel'
+import { toTailwindSnippet } from '../domain/to-tailwind'
 import { CopyButton } from './CopyButton'
 import { Preview } from './Preview'
 import { copy } from './copy'
@@ -25,10 +25,9 @@ export function DesignDrawer({
   const panel = useRef<HTMLElement>(null)
   const [leaving, setLeaving] = useState(false)
   const [colorway, setColorway] = useState(() => defaultColorId(design.colors))
-  const previewDocument = buildPreviewDocument(
-    design.html,
-    design.css[colorway] ?? '',
-  )
+  const selectedCss = design.css[colorway] ?? ''
+  const previewDocument = buildPreviewDocument(design.html, selectedCss)
+  const tailwindSnippet = toTailwindSnippet(design.html, selectedCss)
 
   function close() {
     setLeaving(true)
@@ -102,10 +101,21 @@ export function DesignDrawer({
           </details>
           <details open>
             <summary>CSS</summary>
-            <CssCopyPanel
+            <CopyButton language={language} source={selectedCss} type="css" />
+            <pre>
+              <code>{selectedCss}</code>
+            </pre>
+          </details>
+          <details open>
+            <summary>Tailwind</summary>
+            <CopyButton
               language={language}
-              css={design.css[colorway] ?? ''}
+              source={tailwindSnippet}
+              type="tailwind"
             />
+            <pre>
+              <code>{tailwindSnippet}</code>
+            </pre>
           </details>
         </article>
       </aside>

@@ -1,5 +1,5 @@
 import { exports as workerExports } from 'cloudflare:workers'
-import { describe, expect, it } from 'vitest'
+import { beforeAll, describe, expect, it } from 'vitest'
 
 import { copy } from '../ui/copy'
 import { overlayScrollKey } from '../ui/scroll-key'
@@ -15,59 +15,73 @@ async function page(
 }
 
 describe('localized Web UI', () => {
-  it('sets html lang from the path', async () => {
-    const japanese = await page('/ja')
-    const english = await page('/en')
+  describe('ja landing', () => {
+    let status = 0
+    let html = ''
 
-    expect(japanese.response.status).toBe(200)
-    expect(japanese.html).toContain('<html lang="ja">')
-    expect(english.response.status).toBe(200)
-    expect(english.html).toContain('<html lang="en">')
-  })
+    beforeAll(async () => {
+      const result = await page('/ja')
+      status = result.response.status
+      html = result.html
+    })
 
-  it('puts search and every design type on the landing page with live previews', async () => {
-    const result = await page('/ja')
+    it('uses the path language', () => {
+      expect(status).toBe(200)
+      expect(html).toContain('<html lang="ja">')
+    })
 
-    expect(result.html).toContain('action="/ja"')
-    expect(result.html).toContain('name="q"')
-    expect(result.html).toContain('name="design_type_kind"')
-    expect(result.html).toContain('name="design_type_name"')
-    expect(result.html).toContain('id="component-button"')
-    expect(result.html).toContain('id="component-toggle"')
-    expect(result.html).toContain('id="component-input"')
-    expect(result.html).toContain('id="component-dialog"')
-    expect(result.html).toContain('id="component-modal"')
-    expect(result.html).toContain('id="component-card"')
-    expect(result.html).toContain('トグル')
-    expect(result.html).not.toContain('name="lang"')
-    for (const kind of [
-      'component',
-      'layout',
-      'flex',
-      'grid',
-      'animation',
-      'background',
-      'icon',
-      'token',
-    ]) {
-      expect(result.html).toContain(`id="type-${kind}"`)
-    }
-    expect(result.html).toContain('/ja/ghost-button')
-    expect(result.html).not.toContain('おすすめ')
-    expect(result.html).not.toContain('name="favorite"')
-    expect(result.html).not.toContain('component:button')
-    expect(result.html).not.toContain('aria-label="ジャンル"')
-    expect(result.html).toContain('srcDoc=')
-    expect(result.html).toContain('sandbox=""')
-    expect(result.html).toContain('Save design')
-    expect(result.html).not.toContain('colorway-previews')
-    expect(result.html).not.toContain('design-drawer')
+    it('has search without lang in the query', () => {
+      expect(html).toContain('action="/ja"')
+      expect(html).toContain('name="q"')
+      expect(html).toContain('name="design_type_kind"')
+      expect(html).toContain('name="design_type_name"')
+      expect(html).not.toContain('name="lang"')
+    })
+
+    it('lists design types and button families', () => {
+      expect(html).toContain('id="component-button"')
+      expect(html).toContain('id="component-toggle"')
+      expect(html).toContain('id="component-input"')
+      expect(html).toContain('id="component-dialog"')
+      expect(html).toContain('id="component-modal"')
+      expect(html).toContain('id="component-card"')
+      expect(html).toContain('トグル')
+      for (const kind of [
+        'component',
+        'layout',
+        'flex',
+        'grid',
+        'animation',
+        'background',
+        'icon',
+        'token',
+      ]) {
+        expect(html).toContain(`id="type-${kind}"`)
+      }
+    })
+
+    it('shows live preview cards', () => {
+      expect(html).toContain('/ja/ghost-button')
+      expect(html).toContain('srcDoc=')
+      expect(html).toContain('sandbox=""')
+      expect(html).toContain('Save design')
+      expect(html).not.toContain('colorway-previews')
+      expect(html).not.toContain('design-drawer')
+    })
+
+    it('hides catalog meta on cards', () => {
+      expect(html).not.toContain('おすすめ')
+      expect(html).not.toContain('name="favorite"')
+      expect(html).not.toContain('component:button')
+      expect(html).not.toContain('aria-label="ジャンル"')
+    })
   })
 
   it('keeps language in the path and SearchQuery in the query string', async () => {
     const result = await page('/en?q=ghost')
 
     expect(result.response.status).toBe(200)
+    expect(result.html).toContain('<html lang="en">')
     expect(result.html).toContain('action="/en"')
     expect(result.html).toContain('name="q"')
     expect(result.html).toContain('value="ghost"')
@@ -84,42 +98,65 @@ describe('localized Web UI', () => {
     expect(result.html).toContain('該当するデザインはありません。')
   })
 
-  it('renders preview and two original-source details blocks', async () => {
-    const result = await page('/ja/ghost-button')
+  describe('ghost-button drawer', () => {
+    let status = 0
+    let html = ''
 
-    expect(result.response.status).toBe(200)
-    expect(result.html).toContain('action="/ja"')
-    expect(result.html).toContain('class="design-drawer')
-    expect(result.html).toContain('class="design-scrim')
-    expect(result.html).toContain('<summary>HTML</summary>')
-    expect(result.html).toContain('<summary>CSS</summary>')
-    expect(result.html.match(/<details open/g)).toHaveLength(2)
-    expect(result.html).toContain(
-      '&lt;button type=&quot;button&quot;&gt;Save design&lt;/button&gt;',
-    )
-    expect(result.html).toContain('sandbox=""')
-    expect(result.html).toContain('srcDoc=')
-    expect(result.html).not.toContain('allow-scripts')
-    expect(result.html).not.toContain('allow-same-origin')
-    expect(result.html).toContain('HTMLをコピー')
-    expect(result.html).toContain('CSSをコピー')
-    expect(result.html).toContain('class="copy-control"')
-    expect(result.html).toContain('class="preview-heading"')
-    expect(result.html).toContain('色彩')
-    expect(result.html).toContain('type="radio"')
-    expect(result.html).toContain('value="warm"')
-    expect(result.html).toContain('value="mono"')
-    expect(result.html).toContain('value="dark"')
-    expect(result.html).toContain('モノクロ')
-    expect(result.html).toContain('ダーク')
-    expect(result.html).toContain(':root {')
-    expect(result.html).toContain('--ink: #241c16;')
-    expect(result.html).toContain('ゴーストボタン')
-    expect(result.html).toContain('低彩度の境界線ボタン')
-    expect(result.html).not.toContain('おすすめ')
-    expect(result.html).not.toContain('aria-label="genres"')
-    expect(result.html).not.toContain('aria-label="tags"')
-    expect(result.html).not.toContain('種類:')
+    beforeAll(async () => {
+      const result = await page('/ja/ghost-button')
+      status = result.response.status
+      html = result.html
+    })
+
+    it('opens the drawer chrome', () => {
+      expect(status).toBe(200)
+      expect(html).toContain('action="/ja"')
+      expect(html).toContain('class="design-drawer')
+      expect(html).toContain('class="design-scrim')
+      expect(html).toContain('ゴーストボタン')
+      expect(html).toContain('低彩度の境界線ボタン')
+    })
+
+    it('shows original HTML and CSS', () => {
+      expect(html).toContain('<summary>HTML</summary>')
+      expect(html).toContain('<summary>CSS</summary>')
+      expect(html).toContain(
+        '&lt;button type=&quot;button&quot;&gt;Save design&lt;/button&gt;',
+      )
+      expect(html).toContain(':root {')
+      expect(html).toContain('--ink: #241c16;')
+    })
+
+    it('shows a derived Tailwind copy block', () => {
+      expect(html).toContain('<summary>Tailwind</summary>')
+      expect(html.match(/<details open/g)).toHaveLength(3)
+      expect(html).toContain('HTMLをコピー')
+      expect(html).toContain('CSSをコピー')
+      expect(html).toContain('Tailwindをコピー')
+      expect(html).toContain('class="copy-control"')
+    })
+
+    it('sandboxes the preview and offers colorways', () => {
+      expect(html).toContain('sandbox=""')
+      expect(html).toContain('srcDoc=')
+      expect(html).not.toContain('allow-scripts')
+      expect(html).not.toContain('allow-same-origin')
+      expect(html).toContain('class="preview-heading"')
+      expect(html).toContain('色彩')
+      expect(html).toContain('type="radio"')
+      expect(html).toContain('value="warm"')
+      expect(html).toContain('value="mono"')
+      expect(html).toContain('value="dark"')
+      expect(html).toContain('モノクロ')
+      expect(html).toContain('ダーク')
+    })
+
+    it('hides catalog meta in the drawer', () => {
+      expect(html).not.toContain('おすすめ')
+      expect(html).not.toContain('aria-label="genres"')
+      expect(html).not.toContain('aria-label="tags"')
+      expect(html).not.toContain('種類:')
+    })
   })
 
   it.each([
@@ -140,11 +177,13 @@ describe('localized Web UI', () => {
     )
   })
 
-  it('names the copy confirmation next to each copy button', () => {
+  it('names the copy confirmation as 「○○をコピーしました」', () => {
     expect(copy('copiedHtml', 'ja')).toBe('HTMLをコピーしました')
     expect(copy('copiedCss', 'ja')).toBe('CSSをコピーしました')
+    expect(copy('copiedTailwind', 'ja')).toBe('Tailwindをコピーしました')
     expect(copy('copiedHtml', 'en')).toBe('Copied HTML')
     expect(copy('copiedCss', 'en')).toBe('Copied CSS')
+    expect(copy('copiedTailwind', 'en')).toBe('Copied Tailwind')
   })
 
   it('keeps list and overlay routes on the same scroll restoration key', () => {

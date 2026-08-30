@@ -3,16 +3,22 @@ import { useEffect, useState } from 'react'
 import { copy } from './copy'
 import type { Language } from './language'
 
+const copyKeys = {
+  css: { label: 'copyCss', done: 'copiedCss' },
+  html: { label: 'copyHtml', done: 'copiedHtml' },
+  tailwind: { label: 'copyTailwind', done: 'copiedTailwind' },
+} as const
+
 interface CopyButtonProps {
   language: Language
   source: string
-  type: 'css' | 'html'
+  type: keyof typeof copyKeys
 }
 
 export function CopyButton({ language, source, type }: CopyButtonProps) {
   const [notice, setNotice] = useState(0)
-  const label = copy(type === 'html' ? 'copyHtml' : 'copyCss', language)
-  const done = copy(type === 'html' ? 'copiedHtml' : 'copiedCss', language)
+  const label = copy(copyKeys[type].label, language)
+  const done = copy(copyKeys[type].done, language)
 
   useEffect(() => {
     if (notice === 0) return
@@ -39,9 +45,9 @@ export function CopyButton({ language, source, type }: CopyButtonProps) {
         {label}
       </button>
       {notice > 0 ? (
-        <p key={notice} className="copy-notice" role="status">
-          {done}
-        </p>
+        <article key={notice} className="copy-notice" role="status">
+          <p>{done}</p>
+        </article>
       ) : null}
     </div>
   )
