@@ -46,6 +46,7 @@ export function Preview({
         title={copy('preview', language)}
         sandbox=""
         srcDoc={previewDocument}
+        loading={compact ? 'lazy' : undefined}
         inert={compact ? true : undefined}
         tabIndex={compact ? -1 : undefined}
       />

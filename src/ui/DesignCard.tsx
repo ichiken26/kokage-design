@@ -1,8 +1,7 @@
 import { Link } from '@tanstack/react-router'
 
-import type { Design } from '../contracts/generated/design'
+import type { CatalogCard } from '../application/catalog-view'
 import type { SearchQuery } from '../contracts/generated/search-query'
-import { defaultColorCss, defaultColorId } from '../domain/colorway'
 import { buildPreviewDocument } from '../domain/preview-document'
 import { Preview } from './Preview'
 import { localized, type Language } from './language'
@@ -13,7 +12,7 @@ export function DesignCard({
   language,
   search = {},
 }: {
-  design: Design
+  design: CatalogCard
   language: Language
   search?: SearchQuery
 }) {
@@ -24,10 +23,7 @@ export function DesignCard({
       <Preview
         compact
         language={language}
-        previewDocument={buildPreviewDocument(
-          design.html,
-          defaultColorCss(design.css, defaultColorId(design.colors)),
-        )}
+        previewDocument={buildPreviewDocument(design.html, design.css)}
       />
       <header>
         <h2>
