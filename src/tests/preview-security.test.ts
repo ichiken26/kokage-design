@@ -54,7 +54,7 @@ const validInput = {
     },
     { id: 'dark', is_default: false, color_name: { ja: 'ダーク', en: 'Dark' } },
   ],
-}
+} satisfies Parameters<typeof composeCatalogDesign>[0]
 
 describe('preview security', () => {
   it.each(maliciousHtml)('makes malicious HTML inert: %s', (html) => {

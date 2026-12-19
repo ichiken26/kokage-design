@@ -61,10 +61,11 @@ describe('localized Web UI', () => {
     })
 
     it('shows live preview cards', () => {
-      expect(html).toContain('/ja/ghost-button')
       expect(html).toContain('srcDoc=')
       expect(html).toContain('sandbox=""')
-      expect(html).toContain('Save design')
+      expect(html.match(/<iframe\b/g)).toHaveLength(16)
+      expect(html).toContain('loading="lazy"')
+      expect(html).toContain('design_type_name=button')
       expect(html).not.toContain('colorway-previews')
       expect(html).not.toContain('design-drawer')
     })
@@ -89,6 +90,21 @@ describe('localized Web UI', () => {
     expect(result.html).toContain('/en/ghost-button')
     expect(result.html).toContain('srcDoc=')
     expect(result.html).toContain('sandbox=""')
+  })
+
+  it('bounds filtered SSR and preserves filters in pagination and detail links', async () => {
+    const result = await page('/ja?design_type_kind=component&limit=50')
+    expect(result.response.status).toBe(200)
+    expect(result.html.match(/<iframe\b/g)).toHaveLength(12)
+    expect(result.html).toContain('rel="next"')
+    expect(result.html).toContain('offset=12')
+    expect(result.html).toContain('design_type_kind=component')
+
+    const second = await page('/ja?design_type_kind=component&offset=12')
+    expect(second.response.status).toBe(200)
+    expect(second.html.match(/<iframe\b/g)).toHaveLength(12)
+    expect(second.html).toContain('rel="prev"')
+    expect(second.html).toContain('offset=24')
   })
 
   it('renders an empty result state', async () => {

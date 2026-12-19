@@ -121,7 +121,7 @@ const SAFE_PROPS = new Set([
   'z-index',
 ])
 
-const KEYWORD_CLASS: Record<string, Record<string, string>> = {
+const KEYWORD_CLASS: Partial<Record<string, Record<string, string>>> = {
   background: { none: 'bg-transparent', transparent: 'bg-transparent' },
   'background-color': { transparent: 'bg-transparent' },
   'border-radius': { '50%': 'rounded-full', '999px': 'rounded-full', '9999px': 'rounded-full' },
@@ -409,7 +409,7 @@ function applyToTargets(html: string, target: string, classes: string): string {
     }
     const [typeName, className] = target.split('.')
     if (tag !== typeName) return openTag
-    return classNames(openTag).includes(className ?? '')
+    return classNames(openTag).includes(className)
       ? withClasses(openTag, classes)
       : openTag
   })

@@ -9,7 +9,8 @@ import { toTailwindSnippet } from '../domain/to-tailwind'
 import { CopyButton } from './CopyButton'
 import { Preview } from './Preview'
 import { copy } from './copy'
-import { localized, type Language } from './language'
+import { localized } from './language'
+import type { Language } from './language'
 
 export function DesignDrawer({
   design,

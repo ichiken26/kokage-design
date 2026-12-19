@@ -1,37 +1,37 @@
 import { Link } from '@tanstack/react-router'
 
-import type { Design } from '../contracts/generated/design'
+import type { CatalogCard } from '../application/catalog-view'
 import type { SearchQuery } from '../contracts/generated/search-query'
-import { defaultColorCss, defaultColorId } from '../domain/colorway'
 import { buildPreviewDocument } from '../domain/preview-document'
 import { Preview } from './Preview'
-import { localized, type Language } from './language'
-import { catalogHref } from './search'
+import { localized } from './language'
+import type { Language } from './language'
 
 export function DesignCard({
   design,
   language,
   search = {},
 }: {
-  design: Design
+  design: CatalogCard
   language: Language
   search?: SearchQuery
 }) {
-  const href = catalogHref(language, search, design.id)
-
   return (
     <article className="design-card">
       <Preview
         compact
         language={language}
-        previewDocument={buildPreviewDocument(
-          design.html,
-          defaultColorCss(design.css, defaultColorId(design.colors)),
-        )}
+        previewDocument={buildPreviewDocument(design.html, design.css)}
       />
       <header>
         <h2>
-          <Link href={href} resetScroll={false}>
+          <Link
+            to="/$lang/$id"
+            params={{ lang: language, id: design.id }}
+            search={search}
+            resetScroll={false}
+            preload={false}
+          >
             {localized(design.name, language)}
           </Link>
         </h2>

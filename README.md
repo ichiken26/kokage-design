@@ -36,6 +36,17 @@ catalog/components/button/ghost-button/
 
 `meta.json` は `prompts/schemas/catalog-entry.schema.json` に従い、`id` は書きません。`id` はディレクトリ名です。`created_at` と `updated_at` は RFC 3339 date-time を手で記録します。HTML/CSS はビルド時に Worker bundle へ収録され、ファイル不足、スキーマ違反、JavaScript、イベント属性、通信を発生させる URL があればテストまたは起動が失敗します。
 
+## Web UI の負荷対策
+
+未絞り込みの一覧は種別ごとに最大2件のプレビューと全件数・部品別リンクを表示します。
+絞り込み結果は最大12件ずつ表示し、`limit` / `offset` で次のページに移動します。
+一覧から詳細を開いて閉じても検索条件とページ位置が保持されます。
+HTTP / MCP の検索件数制限は従来通りです。
+
+`public/robots.txt` で Anthropic の自動収集用 ClaudeBot と Claude-SearchBot を拒否します。
+Claude-User と MCP の利用は拒否しません。robots.txt は準拠するクローラーへの指示であり、アクセス制御ではありません。
+デプロイ後は `GET /robots.txt` の応答と Workers の CPU time / exceededCpu を確認してください。
+
 ## Public interfaces
 
 HTTP は読み取り専用です。

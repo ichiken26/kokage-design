@@ -18,7 +18,9 @@ export function hasUiFilters(query: SearchQuery): boolean {
       query.tag ||
       query.favorite !== undefined ||
       query.design_type_kind ||
-      query.design_type_name,
+      query.design_type_name ||
+      query.limit !== undefined ||
+      (query.offset ?? 0) > 0,
   )
 }
 
@@ -35,6 +37,11 @@ export function catalogHref(
   if (query.tag) params.set('tag', query.tag)
   if (query.design_type_kind) params.set('design_type_kind', query.design_type_kind)
   if (query.design_type_name) params.set('design_type_name', query.design_type_name)
+  if (query.favorite !== undefined) {
+    params.set('favorite', String(query.favorite))
+  }
+  if (query.limit !== undefined) params.set('limit', String(query.limit))
+  if (query.offset) params.set('offset', String(query.offset))
   const qs = params.toString()
   return qs ? `${path}?${qs}` : path
 }

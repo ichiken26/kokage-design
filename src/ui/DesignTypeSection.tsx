@@ -1,29 +1,32 @@
-import type { Design } from '../contracts/generated/design'
-import type { SearchQuery } from '../contracts/generated/search-query'
+import type { CatalogGroup } from '../application/catalog-view'
 import { DesignCard } from './DesignCard'
 import { copy } from './copy'
 import {
   componentFamilyLabel,
+  componentFamilyOrder,
   designTypeLabel,
-  groupByTypeName,
-  type DesignTypeKind,
 } from './design-types'
+import type { DesignTypeKind } from './design-types'
 import type { Language } from './language'
 import { catalogHref } from './search'
 
 export function DesignTypeSection({
   kind,
-  items,
+  group,
   language,
-  search = {},
 }: {
   kind: DesignTypeKind
-  items: Design[]
+  group: CatalogGroup
   language: Language
-  search?: SearchQuery
 }) {
-  const families =
-    kind === 'component' ? groupByTypeName(items) : [{ name: kind, items }]
+  const familyCounts = new Map(
+    group.families.map((family) => [family.name, family.total]),
+  )
+  const known = componentFamilyOrder.filter((name) => familyCounts.has(name))
+  const extra = [...familyCounts.keys()]
+    .filter((name) => !componentFamilyOrder.some((family) => family === name))
+    .sort((left, right) => left.localeCompare(right))
+  const families = [...known, ...extra]
 
   return (
     <section
@@ -35,7 +38,7 @@ export function DesignTypeSection({
         <h2 id={`type-${kind}-heading`}>
           {designTypeLabel(kind, language)}
           <span>
-            {items.length} {copy('resultCount', language)}
+            {group.total} {copy('resultCount', language)}
           </span>
         </h2>
         <a href={catalogHref(language, { design_type_kind: kind })}>
@@ -47,60 +50,28 @@ export function DesignTypeSection({
           className="subtype-jump"
           aria-label={copy('browseByFamily', language)}
         >
-          {families.map((family) => (
-            <a key={family.name} href={`#component-${family.name}`}>
-              {componentFamilyLabel(family.name, language)}
-              <span>{family.items.length}</span>
+          {families.map((name) => (
+            <a
+              key={name}
+              id={`component-${name}`}
+              href={catalogHref(language, {
+                design_type_kind: kind,
+                design_type_name: name,
+              })}
+            >
+              {componentFamilyLabel(name, language)}
+              <span>{familyCounts.get(name)}</span>
             </a>
           ))}
         </nav>
       ) : null}
-      {kind === 'component' ? (
-        families.map((family) => (
-          <section
-            key={family.name}
-            id={`component-${family.name}`}
-            className="family-section"
-            aria-labelledby={`component-${family.name}-heading`}
-          >
-            <header className="type-section-header">
-              <h3 id={`component-${family.name}-heading`}>
-                {componentFamilyLabel(family.name, language)}
-                <span>
-                  {family.items.length} {copy('resultCount', language)}
-                </span>
-              </h3>
-              <a
-                href={catalogHref(language, {
-                  design_type_kind: 'component',
-                  design_type_name: family.name,
-                })}
-              >
-                {copy('viewType', language)}
-              </a>
-            </header>
-            <ul className="design-list">
-              {family.items.map((design) => (
-                <li key={design.id}>
-                  <DesignCard
-                    design={design}
-                    language={language}
-                    search={search}
-                  />
-                </li>
-              ))}
-            </ul>
-          </section>
-        ))
-      ) : (
-        <ul className="design-list">
-          {items.map((design) => (
-            <li key={design.id}>
-              <DesignCard design={design} language={language} search={search} />
-            </li>
-          ))}
-        </ul>
-      )}
+      <ul className="design-list">
+        {group.items.map((design) => (
+          <li key={design.id}>
+            <DesignCard design={design} language={language} />
+          </li>
+        ))}
+      </ul>
     </section>
   )
 }

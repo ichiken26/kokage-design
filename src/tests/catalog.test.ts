@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import * as application from '../application/designs'
+import type { Design } from '../contracts/generated/design'
 import { getDesign, searchDesigns } from '../application/designs'
 import {
   parseCatalogMetaPath,
@@ -22,7 +23,7 @@ const metadata = {
 }
 
 const sheet = 'button { color: #222; }'
-const colors = [
+const colors: Design['colors'] = [
   { id: 'warm', is_default: true, color_name: { ja: '暖色', en: 'Warm' } },
   { id: 'mono', is_default: false, color_name: { ja: 'モノクロ', en: 'Mono' } },
   { id: 'dark', is_default: false, color_name: { ja: 'ダーク', en: 'Dark' } },
@@ -94,9 +95,9 @@ describe('catalog repository', () => {
   it('allows fragment and data URLs in CSS', () => {
     const css =
       '.a{mask:url("#shape")}.b{background:url(data:image/png;base64,AA)}'
-    const colors = { warm: css, mono: css, dark: css }
-    expect(composeCatalogDesign({ ...validInput, css: colors }).css).toEqual(
-      colors,
+    const embeddedColors = { warm: css, mono: css, dark: css }
+    expect(composeCatalogDesign({ ...validInput, css: embeddedColors }).css).toEqual(
+      embeddedColors,
     )
   })
 

@@ -46,6 +46,17 @@ const colorJsonModules = rawSources(
   }),
 )
 
+// Index color metadata once instead of scanning every color for every design.
+const colorPathsByDirectory = new Map<string, string[]>()
+for (const path of Object.keys(colorJsonModules)) {
+  const colorDirectory = path.lastIndexOf('/', path.lastIndexOf('/') - 1)
+  const directory = path.slice(0, colorDirectory + 1)
+  const paths = colorPathsByDirectory.get(directory) ?? []
+  paths.push(path)
+  colorPathsByDirectory.set(directory, paths)
+}
+for (const paths of colorPathsByDirectory.values()) paths.sort()
+
 export class CatalogValidationError extends Error {
   constructor(id: string, reason: string) {
     super(`Invalid catalog entry "${id}": ${reason}`)
@@ -61,7 +72,7 @@ function catalogIdentityFromPath(path: string): {
     const parsed = parseCatalogMetaPath(path)
     return {
       id: parsed.id,
-      design_type: parsed.design_type as Design['design_type'],
+      design_type: parsed.design_type,
     }
   } catch (error) {
     throw new CatalogValidationError(
@@ -199,9 +210,7 @@ function loadColors(
 ): { css: Design['css']; colors: Design['colors'] } {
   const structure = cssModules[`${directory}example.css`] ?? ''
   if (structure) assertSafeCss(structure)
-  const jsonPaths = Object.keys(colorJsonModules)
-    .filter((path) => path.startsWith(directory))
-    .sort()
+  const jsonPaths = colorPathsByDirectory.get(directory) ?? []
   if (jsonPaths.length === 0) {
     throw new CatalogValidationError(id, 'missing color folders')
   }
@@ -246,11 +255,12 @@ const designs = Object.entries(metadataModules)
   .sort((left, right) => left.id.localeCompare(right.id))
 
 assertUniqueIds(designs)
+const designsById = new Map(designs.map((design) => [design.id, design]))
 
 export function readAllDesigns(): readonly Design[] {
   return designs
 }
 
 export function readDesignById(id: string): Design | undefined {
-  return designs.find((design) => design.id === id)
+  return designsById.get(id)
 }
