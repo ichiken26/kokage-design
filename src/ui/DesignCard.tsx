@@ -6,7 +6,6 @@ import { buildPreviewDocument } from '../domain/preview-document'
 import { Preview } from './Preview'
 import { localized } from './language'
 import type { Language } from './language'
-import { catalogHref } from './search'
 
 export function DesignCard({
   design,
@@ -17,8 +16,6 @@ export function DesignCard({
   language: Language
   search?: SearchQuery
 }) {
-  const href = catalogHref(language, search, design.id)
-
   return (
     <article className="design-card">
       <Preview
@@ -28,7 +25,13 @@ export function DesignCard({
       />
       <header>
         <h2>
-          <Link href={href} resetScroll={false}>
+          <Link
+            to="/$lang/$id"
+            params={{ lang: language, id: design.id }}
+            search={search}
+            resetScroll={false}
+            preload={false}
+          >
             {localized(design.name, language)}
           </Link>
         </h2>

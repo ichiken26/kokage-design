@@ -50,11 +50,10 @@ function createSaveMiddleware() {
       return
     }
     void jiti
-      .import(saveHandler)
-      .then(
-        (mod: { saveCatalogRequest: (req: IncomingMessage) => Promise<{ ok: true }> }) =>
-          mod.saveCatalogRequest(req),
-      )
+      .import<{
+        saveCatalogRequest: (req: IncomingMessage) => Promise<{ ok: true }>
+      }>(saveHandler)
+      .then((mod) => mod.saveCatalogRequest(req))
       .then((body) => sendJson(res, 200, body))
       .catch((error: unknown) => {
         if (isMissingAdmin(error)) {
