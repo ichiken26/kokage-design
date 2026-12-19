@@ -3,9 +3,10 @@ import type { AnyRoute } from '@tanstack/react-router'
 import { routeTree as publicRouteTree } from './routeTree.gen'
 import { overlayScrollKey } from './ui/scroll-key'
 
-const localAdmin = import.meta.glob('./admin/register.tsx', {
-  eager: true,
-}) as Record<string, { attachAdmin?: (tree: AnyRoute) => AnyRoute }>
+const localAdmin = import.meta.glob<{ attachAdmin?: (tree: AnyRoute) => AnyRoute }>(
+  './admin/register.tsx',
+  { eager: true },
+)
 
 let cachedTree: AnyRoute | undefined
 

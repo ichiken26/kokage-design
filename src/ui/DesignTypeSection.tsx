@@ -5,8 +5,8 @@ import {
   componentFamilyLabel,
   componentFamilyOrder,
   designTypeLabel,
-  type DesignTypeKind,
 } from './design-types'
+import type { DesignTypeKind } from './design-types'
 import type { Language } from './language'
 import { catalogHref } from './search'
 

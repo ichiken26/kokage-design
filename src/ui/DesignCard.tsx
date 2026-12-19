@@ -4,7 +4,8 @@ import type { CatalogCard } from '../application/catalog-view'
 import type { SearchQuery } from '../contracts/generated/search-query'
 import { buildPreviewDocument } from '../domain/preview-document'
 import { Preview } from './Preview'
-import { localized, type Language } from './language'
+import { localized } from './language'
+import type { Language } from './language'
 import { catalogHref } from './search'
 
 export function DesignCard({

@@ -1,5 +1,6 @@
 import type { Design } from '../contracts/generated/design'
-import { copy, type CopyKey } from './copy'
+import { copy } from './copy'
+import type { CopyKey } from './copy'
 import type { Language } from './language'
 
 export const designTypeKinds = [

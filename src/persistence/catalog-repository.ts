@@ -72,7 +72,7 @@ function catalogIdentityFromPath(path: string): {
     const parsed = parseCatalogMetaPath(path)
     return {
       id: parsed.id,
-      design_type: parsed.design_type as Design['design_type'],
+      design_type: parsed.design_type,
     }
   } catch (error) {
     throw new CatalogValidationError(

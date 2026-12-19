@@ -94,9 +94,9 @@ describe('catalog repository', () => {
   it('allows fragment and data URLs in CSS', () => {
     const css =
       '.a{mask:url("#shape")}.b{background:url(data:image/png;base64,AA)}'
-    const colors = { warm: css, mono: css, dark: css }
-    expect(composeCatalogDesign({ ...validInput, css: colors }).css).toEqual(
-      colors,
+    const embeddedColors = { warm: css, mono: css, dark: css }
+    expect(composeCatalogDesign({ ...validInput, css: embeddedColors }).css).toEqual(
+      embeddedColors,
     )
   })
 
